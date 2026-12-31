@@ -1,0 +1,47 @@
+An add-on for Boss AI Choice. It brings back fights that other mods have replaced since then, as further choices in its settings. Beta.
+
+So far there are three:
+- Skeletron Prime, "Overhaul (old: with the Twins)": the fight of Calamity Overhaul as it was until the summer of 2026. He calls the Twins to help him. In between, two huge Destroyers cross the screen while a ring of probes closes around you.
+- Lunatic Cultist, "Overhaul (old: clones and sacrifice)": the fight of Calamity Overhaul as it was until August 2026. He hides among his clones and all of them cast. Hit the real one and he staggers without any defence. Hit a clone and it strikes back, and after a second mistake he may catch you. His grab hits three times, for 64, 64 and 84, whatever the armour is, and never kills. You can stop his ritual before the Phantasm Dragon comes. Below 28 % of his life he lets go of everything at once.
+- Empress of Light, "Overhaul (old: cage and light bind)": the fight of Calamity Overhaul as it was in August 2026. Its author switched it off before it was finished. We closed the gaps that we found, but it may still be rough. Rings, lances, blades and rays of light, and cages that close around you. In the second phase, or by day, a sigil in the middle of a cage catches whoever is still there at the end. She hits them four times and throws them away, but this never kills. Once, with little life left, she lets go of everything.
+
+How to use it: open the settings of Boss AI Choice and pick it for that boss. It counts from the next spawn. It needs no mode. In multiplayer all players need this mod.
+
+- The pictures and sounds come from the Calamity Overhaul that you have installed. If something is missing there, the choice says so and the boss stays on Auto.
+- Skeletron Prime has as much life as in today's version of Calamity Overhaul. The Lunatic Cultist too, if Brutal World is on; without it he has the life of your world.
+- The Empress of Light has the life of your world. With Brutal World she has as much in every difficulty as in a master world, and 1.5 times that, or twice with Asura. That is what Calamity Overhaul does with most bosses, but it leaves her out.
+- After half of his life Skeletron Prime loses his arms and repairs himself completely, so the whole fight takes about one and a half times the life that is shown. If that is too long for you, turn his life down on the page "Boss Life" of Boss AI Choice.
+- During the fight of Skeletron Prime the Twins only help him. If you call them on their own, your choice for the Twins counts. If they are already there when he appears, they vanish without drops, so do not call all three mechs at once.
+- In a zenith world Skeletron Prime only comes as a part of Mechdusa. There your choice for Mechdusa counts.
+- By day the Empress of Light kills with every hit except those of her light bind, as in the game. The Terraprisma only drops if it is day from before the first hit until her death. She does not leave when the night comes, but then it does not drop any more. She only leaves when all players are dead or far away.
+- The Lunatic Cultist only leaves when all players are dead. While the one he is after is more than 350 blocks away, nothing hurts him.
+- The Lunatic Cultist and the Empress of Light never heal. The pillars come after the Cultist as usual.
+- All of them drop what they drop in your world anyway. The old drops are not back.
+
+The fights are by HoCha113 and the Calamity Overhaul team, MIT License. Source: github.com/HoCha113/CalamityOverhaul, commit 6e4c39c766 (Skeletron Prime), commit b1e67bdfad (Lunatic Cultist) and commit 0d48d1651f (Empress of Light). Five of their shaders are in this mod, because today's version does not have them any more or has changed them: CultistCrystal, CultistElementOrb, CultistSigil, CultistVeil and EmpressScreenPrism. The licence text is in this mod. This add-on is not made by them, so please do not report its bugs to them.
+This is a beta, so please back up your worlds and characters.
+
+---
+
+Boss AI Choice 的附属模组。它把其他模组后来换掉的 Boss 战找回来，作为设置里新的选项。测试版。
+
+目前有三场：
+- 机械骷髅王，“大修（旧版：带双子魔眼）”：灾厄大修 2026 年夏天以前的版本。他会召唤双子魔眼助战，中途还有两条巨大的毁灭者横穿屏幕，同时一圈探测怪向你收拢。
+- 拜月教邪教徒，“大修（旧版：分身与献祭）”：灾厄大修 2026 年 8 月以前的版本。他会混在分身里，和分身一起施法。打中真身，他会踉跄一阵，期间没有防御；打中分身，分身会反击，再打错一次就可能被他抓住。被抓住时会受到三次伤害，分别为 64、64 和 84，不受护甲影响，也不会致死。你可以在幻影弓龙出现之前打断他的仪式。生命值低于 28% 时，他会一口气放出所有招式。
+- 光之女皇，“大修（旧版：光笼与光缚）”：灾厄大修 2026 年 8 月时的版本。作者还没做完就把它停用了。我们补上了找到的缺漏，但有些地方可能仍然粗糙。她会用光环、光枪、光剑和光束攻击，并用光笼把你围住。在第二阶段或白天，光笼中央的法印会抓住收拢时还留在那里的人，打四下后把人甩开，但不会因此致死。生命值所剩不多时，她会有一次把所有招式一起放出来。
+
+使用方法：打开 Boss AI Choice 的设置，为那个 Boss 选择它，从下一次召唤开始生效。不需要开启任何模式。多人游戏中所有玩家都要安装本模组。
+
+- 图片和声音来自你安装的灾厄大修。如果那里缺少了什么，设置里会说明，这个 Boss 保持自动。
+- 机械骷髅王的生命值与现在的灾厄大修相同。拜月教邪教徒在开启残酷世界时也是这样，没有开启时与你的世界相同。
+- 光之女皇的生命值与你的世界相同。开启残酷世界时，她在任何难度下都有大师世界的生命值，再乘以 1.5，开启修罗时乘以 2。灾厄大修对大多数 Boss 都这样做，只是漏掉了她。
+- 生命值降到一半后，机械骷髅王会失去手臂并完全修复自己，所以整场战斗大约要打掉显示生命值的一倍半。如果觉得太久，可以在 Boss AI Choice 的“Boss 血量”页面调低他的生命值。
+- 在机械骷髅王的战斗里，双子魔眼只是帮手。单独召唤它们时，以你为双子魔眼做的选择为准。如果他出现时双子魔眼已经在场，它们会直接消失，也没有掉落物，所以不要同时召唤机械三王。
+- 在天顶世界里，机械骷髅王只会作为机械美杜莎的一部分出现，那时以你为机械美杜莎做的选择为准。
+- 白天时，光之女皇的每次命中都会致死（光缚除外），与原版相同。只有从第一次命中之前到她死亡一直是白天，才会掉落泰拉棱镜。入夜后她不会离开，但就不再掉落。只有所有玩家都死亡或离得太远时她才会离开。
+- 只有所有玩家都死亡时，拜月教邪教徒才会离开。他追的玩家离他超过 350 格时，他不会受到任何伤害。
+- 拜月教邪教徒和光之女皇都不会回血。打败邪教徒之后，天界柱照常出现。
+- 掉落物与你的世界里原本的一样，旧版的掉落物没有加回来。
+
+这三场战斗由 HoCha113 和灾厄大修团队制作，采用 MIT 许可证。来源：github.com/HoCha113/CalamityOverhaul，提交 6e4c39c766（机械骷髅王）、提交 b1e67bdfad（拜月教邪教徒）和提交 0d48d1651f（光之女皇）。本模组带有他们的五个着色器，因为现在的版本里已经没有或改过了：CultistCrystal、CultistElementOrb、CultistSigil、CultistVeil 和 EmpressScreenPrism。许可证全文包含在本模组内。本附属模组不是他们做的，有问题请不要向他们反馈。
+这是测试版，请备份你的世界和角色。

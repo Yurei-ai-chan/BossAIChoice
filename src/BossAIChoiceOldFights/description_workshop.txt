@@ -1,0 +1,66 @@
+[h1]Who is it? - Old Fights[/h1]
+[b]Add-on for Boss AI Choice: brings back three old boss fights of Calamity Overhaul.[/b]
+[list]
+[*]Skeletron Prime (until summer 2026): calls the Twins, with two huge Destroyers and a ring of probes.
+[*]Lunatic Cultist (until August 2026): hides among his clones. Hit the wrong ones and he may catch you.
+[*]Empress of Light (August 2026): cages and a light bind. Her author never finished her. We closed the gaps we found, but she may still be rough.
+[/list]
+[b]Needs[/b] Boss AI Choice, Calamity Overhaul and InnoVault. Pick the fight in the settings of Boss AI Choice. It counts from the next spawn and needs no mode.
+[b]Multiplayer:[/b] all players need it. The settings of the server count.
+[b]Beta:[/b] tested only automatically. No person has fought a boss from start to end yet. Multiplayer: one dedicated server and two players on one Windows PC, not three or more, not the real internet. The light bind never kills, but with two old Empresses the other one can kill you while you are held. Whoever joins during Skeletron Prime's death scene sees it up to about 0.4 s late. Back up your worlds and characters.
+[b]Credits:[/b] fights by HoCha113 and the Calamity Overhaul team (MIT). This add-on is not made by them. Please do not report problems to them or to other mods' authors while it is on. Not made or endorsed by Re-Logic, the tModLoader team or the authors of the mods named.
+In-game texts: English and Simplified Chinese.
+
+[h2]繁體中文[/h2]
+[b]Boss AI Choice 的附屬模組：找回災厄大修的三場舊版頭目戰。[/b]
+[list]
+[*]機械骷髏王（2026 年夏天以前）：叫雙子魔眼幫忙，還有兩條巨大的毀滅者和一圈探測器。
+[*]拜月教邪教徒（2026 年 8 月以前）：混在分身裡，打錯了可能被他抓住。
+[*]光之女皇（2026 年 8 月）：光籠和光縛。作者沒做完，我們補上了找到的缺漏，可能還是粗糙。
+[/list]
+[b]需要[/b] Boss AI Choice、災厄大修（Calamity Overhaul）和 InnoVault。在 Boss AI Choice 的設定裡選，下一次出場開始算，不用開模式。
+[b]多人：[/b]每個玩家都要裝，以伺服器的設定為準。
+[b]測試版：[/b]只自動測過，還沒有真人從頭到尾打過。多人只測過一台專用伺服器和兩位玩家，在同一台 Windows 電腦上；沒測過三人以上和真正的網際網路。光縛不會打死人，但同時有兩個舊版女皇時，另一個可能打死被抓住的你。機械骷髏王死亡過場中加入的人，畫面最多慢約 0.4 秒。請備份世界和角色。
+[b]製作：[/b]戰鬥出自 HoCha113 和災厄大修團隊（MIT）。本模組不是他們做的，開著時請別向他們或其他模組的作者回報問題。不是 Re-Logic、tModLoader 團隊或上述模組作者製作，也沒有得到他們的背書。
+遊戲內文字只有英文和簡體中文。
+
+[h2]简体中文[/h2]
+[b]Boss AI Choice 的附属模组：找回灾厄大修的三场旧版 Boss 战。[/b]
+[list]
+[*]机械骷髅王（2026 年夏天以前）：召唤双子魔眼助战，还有两条巨大的毁灭者和一圈探测怪。
+[*]拜月教邪教徒（2026 年 8 月以前）：混在分身里，打错了可能被他抓住。
+[*]光之女皇（2026 年 8 月）：光笼和光缚。作者没做完，我们补上了找到的缺漏，可能仍然粗糙。
+[/list]
+[b]需要[/b] Boss AI Choice、灾厄大修（Calamity Overhaul）和 InnoVault。在 Boss AI Choice 的设置里选，从下一次召唤开始生效，不需要模式。
+[b]多人：[/b]所有玩家都要安装，以服务器的设置为准。
+[b]测试版：[/b]只自动测过，还没有真人从头到尾打过。多人只测过一台专用服务器和两位玩家，在同一台 Windows 电脑上；没测过三人以上和真正的互联网。光缚不会致死，但同时有两个旧版女皇时，另一个可能打死被抓住的你。机械骷髅王死亡过场中加入的人，画面最多慢约 0.4 秒。请备份世界和角色。
+[b]制作：[/b]战斗出自 HoCha113 和灾厄大修团队（MIT）。本模组不是他们做的，开着时请不要向他们或其他模组的作者反馈问题。不是 Re-Logic、tModLoader 团队或上述模组作者制作，也没有得到他们的认可。
+游戏内文字只有英文和简体中文。
+
+[h2]日本語[/h2]
+[b]Boss AI Choiceのアドオン。Calamity Overhaulの旧版ボス戦を3つ復活させます。[/b]
+[list]
+[*]Skeletron Prime (2026年夏まで): ツインズを呼び、巨大なデストロイヤー2体とプローブの輪も登場
+[*]Lunatic Cultist (2026年8月まで): 分身に隠れ、間違えると捕まることも
+[*]Empress of Light (2026年8月): 光の檻と拘束。作者は未完成のまま。不足は補いましたが粗い可能性あり
+[/list]
+[b]必要:[/b] Boss AI Choice、Calamity Overhaul、InnoVault。Boss AI Choiceの設定で選択。次の出現から有効、モード不要。
+[b]マルチ:[/b] 全員に必要。サーバーの設定が有効。
+[b]ベータ:[/b] 自動テストのみ。最初から最後まで戦った人はまだいません。マルチはWindows PC 1台で専用サーバー1つと2人だけ。3人以上と実際のインターネットは未確認。拘束では死にませんが、旧Empressが2体いると、拘束中にもう1体に倒されることがあります。Skeletron Primeの死亡シーン中の参加者には最大約0.4秒遅れて見えます。ワールドとキャラのバックアップを。
+[b]制作:[/b] 戦闘はHoCha113とCalamity Overhaulチーム (MIT)。本MODは彼らの作ではありません。使用中の問題を彼らや他MODの作者に報告しないでください。Re-Logic、tModLoaderチーム、上記MODの作者による制作・公認ではありません。
+ゲーム内は英語と簡体字中国語のみ。
+
+[h2]한국어[/h2]
+[b]Boss AI Choice의 애드온. Calamity Overhaul의 옛 보스전 세 개를 되살립니다.[/b]
+[list]
+[*]Skeletron Prime (2026년 여름까지): 쌍둥이를 부르고, 거대한 파괴자 둘과 프로브 고리도 등장
+[*]Lunatic Cultist (2026년 8월까지): 분신 사이에 숨고, 잘못 맞히면 붙잡힐 수 있음
+[*]Empress of Light (2026년 8월): 빛의 우리와 속박. 제작자가 완성하지 않음. 찾은 빈 곳은 채웠지만 거칠 수 있음
+[/list]
+[b]필요:[/b] Boss AI Choice, Calamity Overhaul, InnoVault. Boss AI Choice 설정에서 선택. 다음 출현부터 적용, 켤 모드(mode) 없음.
+[b]멀티:[/b] 모두 설치해야 하며 서버의 설정이 적용됨.
+[b]베타:[/b] 자동 테스트만 했음. 처음부터 끝까지 싸워 본 사람은 아직 없음. 멀티는 Windows PC 한 대에서 전용 서버 하나와 2명만. 3명 이상과 실제 인터넷은 미확인. 속박으로 죽지는 않지만, 옛 Empress가 둘이면 붙잡힌 동안 다른 하나에게 죽을 수 있음. Skeletron Prime의 죽음 장면 중 참가자에게는 최대 약 0.4초 늦게 보임. 월드와 캐릭터를 백업하세요.
+[b]제작:[/b] 전투는 HoCha113과 Calamity Overhaul 팀(MIT). 이 모드는 그들이 만들지 않았습니다. 사용 중 생긴 문제를 그들이나 다른 모드 제작자에게 신고하지 마세요. Re-Logic, tModLoader 팀, 위 모드의 제작자가 만들거나 보증한 모드가 아닙니다.
+게임 내 텍스트는 영어와 중국어 간체뿐.
+
+[b]Problems · 問題回報 · 问题反馈 · 不具合 · 문제:[/b] https://github.com/Yurei-ai-chan/BossAIChoice/issues

@@ -1,0 +1,85 @@
+AddedAI: {
+	OverhaulCultist: {
+		DisplayName: 大修（旧版：分身与献祭）
+		Tooltip:
+			'''
+			灾厄大修 2026 年 8 月以前的拜月教邪教徒。
+			他会混在分身里：打中真身，他会踉跄一阵，期间没有防御；打中分身，分身会反击，
+			再打错一次就可能被他抓住。
+			在他举行仪式时造成足够的伤害，幻影弓龙就不会出现。不需要开启任何模式。
+			开启残酷世界时，生命值与现在的版本相同，否则与你的世界相同。
+			他不会回血，所以整场战斗大约就是打掉显示的生命值。
+			'''
+		MissingInOverhaul: 灾厄大修里已经没有 {0}
+		UnknownToInnoVault: InnoVault 没有载入 {0}
+	}
+
+	OverhaulEmpress: {
+		DisplayName: 大修（旧版：光笼与光缚）
+		Tooltip:
+			'''
+			灾厄大修 2026 年 8 月时的光之女皇。
+			作者还没做完就把她停用了，缺少的部分由我们补上，有些地方可能仍然粗糙。
+			她会用光笼把你围住，在第二阶段，收拢时还留在中间的人会被抓住，受到四次伤害，但不会因此致死。
+			不需要开启任何模式。开启残酷世界时，她和其他 Boss 一样有更多生命值，否则与你的世界相同。
+			她不会回血。白天时，除此以外的每次命中都会致死，与原版相同。
+			'''
+		MissingInOverhaul: 灾厄大修里已经没有 {0}
+		UnknownToInnoVault: InnoVault 没有载入 {0}
+	}
+
+	OverhaulPrime: {
+		DisplayName: 大修（旧版：带双子魔眼）
+		Tooltip:
+			'''
+			灾厄大修 2026 年夏天以前的机械骷髅王：他会召唤双子魔眼助战，中途还有两条巨大的毁灭者出现。
+			不需要开启任何模式，生命值与现在的版本相同。
+			生命值降到一半后，他会失去手臂并完全修复自己，所以整场战斗大约要打掉显示生命值的一倍半。
+			如果觉得太久，可以在“Boss 血量”页面调低他的生命值。
+			'''
+		MissingInOverhaul: 灾厄大修里已经没有 {0}
+		UnknownToInnoVault: InnoVault 没有载入 {0}
+	}
+}
+
+OldPrime: {
+	CoinGun: 别妄图用这愚蠢的东西杀死我!去死吧有机体!
+	SpazmatismComes: EUX_001部署成功，行为写入:协同PCZ_001终结目标
+	RetinazerComes: EUX_002部署成功，行为写入:协同PCZ_001终结目标
+	SpazmatismDamaged: EUX_001主结构受损，尝试从战场撤离...
+	RetinazerDamaged: EUX_002主结构受损，尝试从战场撤离...
+	TargetDead: 目标已被终结
+	Leaving: 正在撤离...
+	MissionFailed: 任务失败，尝试从战场撤离...
+}
+
+Projectiles: {
+	CrossPrediction.DisplayName: 预警线
+	CultistArcSpark.DisplayName: 电火花
+	CultistCinderPatch.DisplayName: 燃烧的地面
+	CultistElementOrb.DisplayName: 元素球
+	CultistFireBolt.DisplayName: 火球
+	CultistFrostMistZone.DisplayName: 寒雾
+	CultistIceLance.DisplayName: 冰枪
+	CultistLightningOrb.DisplayName: 闪电球
+	CultistRitualCircle.DisplayName: 仪式
+	CultistSacrificeBrand.DisplayName: 献祭印记
+	CultistSacrificeSeal.DisplayName: 献祭法阵
+	CultistSigilProj.DisplayName: 法印
+	DeadLaser.DisplayName: 死亡激光
+	EmpressAuroraVeil.DisplayName: 极光帷幕
+	EmpressBlade.DisplayName: 光剑
+	EmpressLance.DisplayName: 光枪
+	EmpressLightBind.DisplayName: 光之束缚
+	EmpressPetal.DisplayName: 光之花瓣
+	EmpressPrismBolt.DisplayName: 棱光弹
+	EmpressRadiance.DisplayName: 光辉
+	EmpressSnareSigil.DisplayName: 束缚法印
+	EmpressSunray.DisplayName: 日光束
+	Fireball.DisplayName: 火球
+	Mechanicalworm.DisplayName: 毁灭者
+	PrimeCannonOnSpan.DisplayName: 火箭
+	Probe.DisplayName: 探测怪
+	RocketSkeleton.DisplayName: 火箭
+	SetPosingStarm.DisplayName: 探测怪
+}

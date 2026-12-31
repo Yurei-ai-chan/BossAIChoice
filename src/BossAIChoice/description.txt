@@ -1,0 +1,33 @@
+Boss AI Choice lets you pick, for each boss, whose AI it uses: vanilla, Calamity, Infernum or Calamity Overhaul. Beta.
+
+- 46 bosses: 19 of vanilla, with Moon Lord and Mechdusa, and 27 of Calamity. For the bosses of Calamity you pick Calamity or Infernum. The Empress of Light has no AI of Calamity Overhaul, and for Mechdusa you pick vanilla or Calamity.
+- Set one choice for all bosses, and another one for each boss that should differ.
+- A second page sets how much life the bosses have, from x 0.1 to x 50: by the AI they use, or for a single boss. Without a number there, Calamity's own setting for boss life counts, now also for bosses with Infernum's AI.
+- Not on the list, so your mods decide as always: bosses that are not in the settings, such as the Great Sand Shark.
+- On "Auto" the AI is not changed. Your mods decide as they do today.
+- When you pick one, the boss gets that mod's AI, life and damage, without those of the other mods.
+- General rules of your mods stay, even with vanilla: what Calamity does in every world, such as damage reduction and a few projectile changes, Infernum's rules for Adrenaline and dashes, and loot.
+- A choice counts from the next spawn, never in the middle of a fight.
+- In multiplayer the settings of the server count for everybody, and only the host can change them.
+- The mod you pick needs its own mode turned on in the world. Only Calamity needs none for its own bosses. To choose freely, turn on both Infernum Mode and Brutal World.
+
+Chat command: /bossai, or /bossai all to name every boss
+This is a beta, so please back up your worlds and characters.
+
+---
+
+Boss AI Choice 让你为每个 Boss 单独选择使用谁的 AI：原版、灾厄、炼狱或灾厄大修。测试版。
+
+- 共 46 个 Boss：原版 19 个（包括月亮领主和机械美杜莎），灾厄 27 个。灾厄的 Boss 可以选灾厄或炼狱。光之女皇没有灾厄大修的 AI，机械美杜莎可以选原版或灾厄。
+- 可以为所有 Boss 设置同一个选择，再为个别 Boss 单独选择。
+- 第二页可以设置 Boss 的血量倍数，从 x 0.1 到 x 50：可以按所用的 AI 设置，也可以为单个 Boss 设置。没有设置倍数时，灾厄自己的 Boss 生命值设置有效，现在对使用炼狱 AI 的 Boss 也有效。
+- 设置里没有的 Boss 照常由你的模组决定，例如旱海狂鲨。
+- 选“自动”时不改 AI，由你的模组照常决定。
+- 选定之后，这个 Boss 的 AI、生命和伤害都以你选的为准，不再叠加其他模组的。
+- 模组的通用规则仍然有效，选原版也一样：灾厄在每个世界都有的改动（例如伤害减免和少数弹幕改动），炼狱对肾上腺素和冲刺的规则，以及掉落物。
+- 选择从下一次召唤开始生效，不会在战斗中途改变。
+- 多人游戏中以服务器的设置为准，对所有玩家生效，只有房主可以更改。
+- 所选模组自己的模式必须在这个世界里开启，只有灾厄对它自己的 Boss 不需要。想自由选择，请同时开启炼狱模式和残酷世界。
+
+聊天指令：/bossai，输入 /bossai all 会列出每个 Boss
+这是测试版，请备份你的世界和角色。

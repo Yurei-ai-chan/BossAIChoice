@@ -1,0 +1,62 @@
+// Ported from Calamity Overhaul, MIT License, Copyright 2023 HoCha113 (LICENSE-CalamityOverhaul.txt).
+// Source: Content/PRTTypes/PRT_Smoke.cs at commit 6e4c39c766.
+
+using InnoVault.PRT;
+using Microsoft.Xna.Framework.Graphics;
+using Terraria;
+
+namespace BossAIChoiceOldFights.Prime.Particles;
+
+/// <summary>Smoke, one of 16 pictures.</summary>
+internal class PRT_Smoke : BasePRT
+{
+    public override string Texture => OverhaulAssets.SmokePath;
+    private float Spin;
+    private bool Glowing;
+    private float HueShift;
+    public override bool CanPool => true;
+    public PRT_Smoke Configure(int lt, float opacity, float rotSpeed = 0f, bool glowing = false, float hueshift = 0f) {
+        Lifetime = lt;
+        Opacity = opacity;
+        Spin = rotSpeed;
+        Glowing = glowing;
+        HueShift = hueshift;
+        return this;
+    }
+    public override void Reset() {
+        base.Reset();
+        Spin = 0f;
+        Glowing = false;
+        HueShift = 0f;
+    }
+    public override void SetProperty() {
+        PRTDrawMode = PRTDrawModeEnum.AdditiveBlend;
+        ai[0] = Main.rand.Next(16);
+    }
+    public override void AI() {
+        if (Time / (float)Lifetime < 0.2f) {
+            Scale += 0.01f;
+        }
+        else {
+            Scale *= 0.975f;
+        }
+
+        Color = Main.hslToRgb((Main.rgbToHsl(Color).X + HueShift) % 1, Main.rgbToHsl(Color).Y, Main.rgbToHsl(Color).Z);
+        Opacity *= 0.98f;
+        Rotation += Spin * (Velocity.X > 0 ? 1f : -1f);
+        Velocity *= 0.85f;
+
+        float opacity = Utils.GetLerpValue(1f, 0.85f, LifetimeCompletion, true);
+        Color *= opacity;
+    }
+
+    public override bool PreDraw(SpriteBatch spriteBatch) {
+        Texture2D tex = PRTLoader.PRT_IDToTexture[ID];
+        int index = (int)ai[0];
+        int frameX = index % 4;
+        int frameY = index / 4;
+        Rectangle frame = new Rectangle(frameX * 256, frameY * 256, 256, 256);
+        spriteBatch.Draw(tex, Position - Main.screenPosition, frame, Color * Opacity, Rotation, frame.Size() / 2f, Scale, SpriteEffects.None, 0);
+        return false;
+    }
+}

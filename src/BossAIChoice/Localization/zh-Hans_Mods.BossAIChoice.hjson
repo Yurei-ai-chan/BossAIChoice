@@ -1,0 +1,724 @@
+Configs: {
+	ChoiceConfig: {
+		DisplayName: Boss 使用谁的 AI
+
+		Headers: {
+			HowItWorks:
+				'''
+				选择从下一次召唤开始生效，不会在战斗中途改变。
+				所选模组自己的模式必须在这个世界里开启。
+				想自由选择，请同时开启炼狱模式和残酷世界。
+				多人游戏中以服务器的设置为准，对所有玩家生效，只有房主可以更改。
+				聊天指令 /bossai 可以查看每个 Boss 正在用谁的 AI，以及原因。
+				'''
+
+			VanillaBosses: 原版 Boss
+
+			CalamityBosses: 灾厄的 Boss
+		}
+
+		Default: {
+			Label: 所有 Boss
+			Tooltip:
+				'''
+				用于下面没有单独选择的每个 Boss。
+				没有这种 AI 的 Boss 保持自动，例如给灾厄的 Boss 选原版。
+				自动：什么都不改，由你的模组决定。
+				原版：原版的 AI、生命和伤害。灾厄和炼狱的通用规则仍然有效，例如伤害减免、肾上腺素和掉落物。
+				灾厄：需要复仇模式或 Boss Rush。
+				炼狱：需要炼狱模式。
+				灾厄大修：需要残酷世界。
+				'''
+		}
+
+		KingSlime: {
+			Label: "{$NPCName.KingSlime}"
+			Tooltip: ""
+		}
+
+		EyeOfCthulhu: {
+			Label: "{$NPCName.EyeofCthulhu}"
+			Tooltip: ""
+		}
+
+		EaterOfWorlds: {
+			Label: "{$NPCName.EaterofWorldsHead}"
+			Tooltip: ""
+		}
+
+		BrainOfCthulhu: {
+			Label: "{$NPCName.BrainofCthulhu}"
+			Tooltip: ""
+		}
+
+		QueenBee: {
+			Label: "{$NPCName.QueenBee}"
+			Tooltip: ""
+		}
+
+		Skeletron: {
+			Label: "{$NPCName.SkeletronHead}"
+			Tooltip: "多人游戏中，灾厄没有这个 Boss 自己的 AI。选择灾厄时，他使用原版的 AI，但保留灾厄的生命和伤害。"
+		}
+
+		Deerclops: {
+			Label: "{$NPCName.Deerclops}"
+			Tooltip: ""
+		}
+
+		WallOfFlesh: {
+			Label: "{$NPCName.WallofFlesh}"
+			Tooltip: ""
+		}
+
+		QueenSlime: {
+			Label: "{$NPCName.QueenSlimeBoss}"
+			Tooltip: ""
+		}
+
+		Twins: {
+			Label: 双子魔眼
+			Tooltip: ""
+		}
+
+		Destroyer: {
+			Label: "{$NPCName.TheDestroyer}"
+			Tooltip: ""
+		}
+
+		SkeletronPrime: {
+			Label: "{$NPCName.SkeletronPrime}"
+			Tooltip: ""
+		}
+
+		Mechdusa: {
+			Label: 机械美杜莎
+			Tooltip:
+				'''
+				双子魔眼、毁灭者和机械骷髅王的合体。只在“get fixed boi”种子的世界里出现，这个选择一直有效到她的所有部分都消失为止。
+				炼狱在这种世界里会关闭自己的模式；灾厄大修的毁灭者不会与其他部分合体。所以这两个不能选。
+				'''
+		}
+
+		Plantera: {
+			Label: "{$NPCName.Plantera}"
+			Tooltip: ""
+		}
+
+		Golem: {
+			Label: "{$NPCName.Golem}"
+			Tooltip: ""
+		}
+
+		DukeFishron: {
+			Label: "{$NPCName.DukeFishron}"
+			Tooltip: ""
+		}
+
+		EmpressOfLight: {
+			Label: "{$NPCName.HallowBoss}"
+			Tooltip: ""
+		}
+
+		LunaticCultist: {
+			Label: "{$NPCName.CultistBoss}"
+			Tooltip: ""
+		}
+
+		MoonLord: {
+			Label: "{$NPCName.MoonLordHead}"
+			Tooltip: ""
+		}
+
+		DesertScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.DesertScourgeHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Crabulon: {
+			Label: "{$Mods.CalamityMod.NPCs.Crabulon.DisplayName}"
+			Tooltip: ""
+		}
+
+		HiveMind: {
+			Label: "{$Mods.CalamityMod.NPCs.HiveMind.DisplayName}"
+			Tooltip: ""
+		}
+
+		Perforators: {
+			Label: 血肉宿主
+			Tooltip: ""
+		}
+
+		SlimeGod: {
+			Label: "{$Mods.CalamityMod.NPCs.SlimeGodCore.DisplayName}"
+			Tooltip: ""
+		}
+
+		Cryogen: {
+			Label: "{$Mods.CalamityMod.NPCs.Cryogen.DisplayName}"
+			Tooltip: ""
+		}
+
+		AquaticScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.AquaticScourgeHead.DisplayName}"
+			Tooltip: 它平时也会在硫磺海里游荡，不和玩家战斗。那一只消失之后，新的选择才会生效。
+		}
+
+		BrimstoneElemental: {
+			Label: "{$Mods.CalamityMod.NPCs.BrimstoneElemental.DisplayName}"
+			Tooltip: ""
+		}
+
+		CalamitasClone: {
+			Label: "{$Mods.CalamityMod.NPCs.CalamitasClone.DisplayName}"
+			Tooltip: ""
+		}
+
+		Leviathan: {
+			Label: 利维坦和阿娜希塔
+			Tooltip: ""
+		}
+
+		AstrumAureus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumAureus.DisplayName}"
+			Tooltip: ""
+		}
+
+		PlaguebringerGoliath: {
+			Label: "{$Mods.CalamityMod.NPCs.PlaguebringerGoliath.DisplayName}"
+			Tooltip: ""
+		}
+
+		Ravager: {
+			Label: "{$Mods.CalamityMod.NPCs.RavagerBody.DisplayName}"
+			Tooltip: ""
+		}
+
+		AstrumDeus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumDeusHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		ProfanedGuardians: {
+			Label: 亵渎守卫
+			Tooltip: ""
+		}
+
+		Dragonfolly: {
+			Label: "{$Mods.CalamityMod.NPCs.Dragonfolly.DisplayName}"
+			Tooltip: ""
+		}
+
+		Providence: {
+			Label: "{$Mods.CalamityMod.NPCs.Providence.DisplayName}"
+			Tooltip: 使用炼狱的 AI 时，亵渎晶核不能直接召唤她，要带着它到亵渎花园的祭坛召唤。
+		}
+
+		CeaselessVoid: {
+			Label: "{$Mods.CalamityMod.NPCs.CeaselessVoid.DisplayName}"
+			Tooltip: 使用炼狱的 AI 时，它平时也会在地牢里等待，不和玩家战斗。改选灾厄时，只是在等待的那一只会从世界里消失。
+		}
+
+		StormWeaver: {
+			Label: "{$Mods.CalamityMod.NPCs.StormWeaverHead.DisplayName}"
+			Tooltip: 使用炼狱的 AI 时，它平时也会在天空中飞行，不和玩家战斗。改选灾厄时，只是在等待的那一只会从世界里消失。
+		}
+
+		Signus: {
+			Label: "{$Mods.CalamityMod.NPCs.Signus.DisplayName}"
+			Tooltip: 使用炼狱的 AI 时，它平时也会四处游荡，不和玩家战斗。改选灾厄时，只是在等待的那一只会从世界里消失。亵渎花园里的相遇在每个世界只有一次，可能会因此用掉。之后只有召唤它，它才会出现。
+		}
+
+		Polterghast: {
+			Label: "{$Mods.CalamityMod.NPCs.Polterghast.DisplayName}"
+			Tooltip: ""
+		}
+
+		OldDuke: {
+			Label: "{$Mods.CalamityMod.NPCs.OldDuke.DisplayName}"
+			Tooltip: 灾厄大修的剧情优先。剧情进行期间，无论这里怎么选，他都可能只对话或离开，而不战斗。
+		}
+
+		DevourerOfGods: {
+			Label: "{$Mods.CalamityMod.NPCs.DevourerofGodsHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Yharon: {
+			Label: "{$Mods.CalamityMod.NPCs.Yharon.DisplayName}"
+			Tooltip: ""
+		}
+
+		ExoMechs: {
+			Label: 星流巨械
+			Tooltip: 包括嘉登。他也离开之后，新的选择才会生效。
+		}
+
+		SupremeCalamitas: {
+			Label: "{$Mods.CalamityMod.NPCs.SupremeCalamitas.DisplayName}"
+			Tooltip: ""
+		}
+
+		PrimordialWyrm: {
+			Label: "{$Mods.CalamityMod.NPCs.PrimordialWyrmHead.DisplayName}"
+			Tooltip: ""
+		}
+	}
+
+	LifeConfig: {
+		DisplayName: Boss 血量
+
+		Headers: {
+			HowItWorks:
+				'''
+				Boss 的血量会乘以这里的倍数。从下一次召唤开始生效，不会在战斗中途改变。
+				先看这个 Boss 自己的倍数，再看它所用 AI 的倍数。
+				灾厄的设置“Boss生命值百分比强化”保持不变，对这里没有设置倍数的 Boss 仍然有效，现在也包括炼狱的 Boss。
+				在这里设置倍数后，就用它代替灾厄的设置，两者不会相乘。
+				使用炼狱的 AI 时，x 1 就是炼狱给这个 Boss 的血量。
+				多人游戏中以服务器的设置为准，对所有玩家生效，只有房主可以更改。
+				'''
+
+			VanillaBosses: 原版 Boss
+
+			CalamityBosses: 灾厄的 Boss
+		}
+
+		Vanilla: {
+			Label: 原版
+			Tooltip: 用于正在使用原版 AI 的每个 Boss，选“自动”的也算。Boss 自己的倍数优先。
+		}
+
+		Calamity: {
+			Label: 灾厄
+			Tooltip: 用于正在使用灾厄 AI 的每个 Boss，选“自动”的也算。Boss 自己的倍数优先。
+		}
+
+		Infernum: {
+			Label: 炼狱
+			Tooltip: 用于正在使用炼狱 AI 的每个 Boss，选“自动”的也算。Boss 自己的倍数优先。这一页没有列出、但使用炼狱 AI 的 Boss 也算，例如旱海狂鲨。
+		}
+
+		Overhaul: {
+			Label: 灾厄大修
+			Tooltip: 用于正在使用灾厄大修 AI 的每个 Boss，选“自动”的也算。Boss 自己的倍数优先。
+		}
+
+		KingSlime: {
+			Label: "{$NPCName.KingSlime}"
+			Tooltip: ""
+		}
+
+		EyeOfCthulhu: {
+			Label: "{$NPCName.EyeofCthulhu}"
+			Tooltip: ""
+		}
+
+		EaterOfWorlds: {
+			Label: "{$NPCName.EaterofWorldsHead}"
+			Tooltip: ""
+		}
+
+		BrainOfCthulhu: {
+			Label: "{$NPCName.BrainofCthulhu}"
+			Tooltip: ""
+		}
+
+		QueenBee: {
+			Label: "{$NPCName.QueenBee}"
+			Tooltip: ""
+		}
+
+		Skeletron: {
+			Label: "{$NPCName.SkeletronHead}"
+			Tooltip: ""
+		}
+
+		Deerclops: {
+			Label: "{$NPCName.Deerclops}"
+			Tooltip: ""
+		}
+
+		WallOfFlesh: {
+			Label: "{$NPCName.WallofFlesh}"
+			Tooltip: ""
+		}
+
+		QueenSlime: {
+			Label: "{$NPCName.QueenSlimeBoss}"
+			Tooltip: ""
+		}
+
+		Twins: {
+			Label: 双子魔眼
+			Tooltip: ""
+		}
+
+		Destroyer: {
+			Label: "{$NPCName.TheDestroyer}"
+			Tooltip: ""
+		}
+
+		SkeletronPrime: {
+			Label: "{$NPCName.SkeletronPrime}"
+			Tooltip: ""
+		}
+
+		Mechdusa: {
+			Label: 机械美杜莎
+			Tooltip: ""
+		}
+
+		Plantera: {
+			Label: "{$NPCName.Plantera}"
+			Tooltip: ""
+		}
+
+		Golem: {
+			Label: "{$NPCName.Golem}"
+			Tooltip: ""
+		}
+
+		DukeFishron: {
+			Label: "{$NPCName.DukeFishron}"
+			Tooltip: ""
+		}
+
+		EmpressOfLight: {
+			Label: "{$NPCName.HallowBoss}"
+			Tooltip: ""
+		}
+
+		LunaticCultist: {
+			Label: "{$NPCName.CultistBoss}"
+			Tooltip: ""
+		}
+
+		MoonLord: {
+			Label: "{$NPCName.MoonLordHead}"
+			Tooltip: ""
+		}
+
+		DesertScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.DesertScourgeHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Crabulon: {
+			Label: "{$Mods.CalamityMod.NPCs.Crabulon.DisplayName}"
+			Tooltip: ""
+		}
+
+		HiveMind: {
+			Label: "{$Mods.CalamityMod.NPCs.HiveMind.DisplayName}"
+			Tooltip: ""
+		}
+
+		Perforators: {
+			Label: 血肉宿主
+			Tooltip: ""
+		}
+
+		SlimeGod: {
+			Label: "{$Mods.CalamityMod.NPCs.SlimeGodCore.DisplayName}"
+			Tooltip: ""
+		}
+
+		Cryogen: {
+			Label: "{$Mods.CalamityMod.NPCs.Cryogen.DisplayName}"
+			Tooltip: ""
+		}
+
+		AquaticScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.AquaticScourgeHead.DisplayName}"
+			Tooltip: 不管有没有装这个模组，灾厄的设置对这个 Boss 都无效。在这里或在它所用的 AI 设置倍数才有效。
+		}
+
+		BrimstoneElemental: {
+			Label: "{$Mods.CalamityMod.NPCs.BrimstoneElemental.DisplayName}"
+			Tooltip: ""
+		}
+
+		CalamitasClone: {
+			Label: "{$Mods.CalamityMod.NPCs.CalamitasClone.DisplayName}"
+			Tooltip: ""
+		}
+
+		Leviathan: {
+			Label: 利维坦和阿娜希塔
+			Tooltip: ""
+		}
+
+		AstrumAureus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumAureus.DisplayName}"
+			Tooltip: ""
+		}
+
+		PlaguebringerGoliath: {
+			Label: "{$Mods.CalamityMod.NPCs.PlaguebringerGoliath.DisplayName}"
+			Tooltip: ""
+		}
+
+		Ravager: {
+			Label: "{$Mods.CalamityMod.NPCs.RavagerBody.DisplayName}"
+			Tooltip: ""
+		}
+
+		AstrumDeus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumDeusHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		ProfanedGuardians: {
+			Label: 亵渎守卫
+			Tooltip: ""
+		}
+
+		Dragonfolly: {
+			Label: "{$Mods.CalamityMod.NPCs.Dragonfolly.DisplayName}"
+			Tooltip: ""
+		}
+
+		Providence: {
+			Label: "{$Mods.CalamityMod.NPCs.Providence.DisplayName}"
+			Tooltip: ""
+		}
+
+		CeaselessVoid: {
+			Label: "{$Mods.CalamityMod.NPCs.CeaselessVoid.DisplayName}"
+			Tooltip: ""
+		}
+
+		StormWeaver: {
+			Label: "{$Mods.CalamityMod.NPCs.StormWeaverHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Signus: {
+			Label: "{$Mods.CalamityMod.NPCs.Signus.DisplayName}"
+			Tooltip: ""
+		}
+
+		Polterghast: {
+			Label: "{$Mods.CalamityMod.NPCs.Polterghast.DisplayName}"
+			Tooltip: ""
+		}
+
+		OldDuke: {
+			Label: "{$Mods.CalamityMod.NPCs.OldDuke.DisplayName}"
+			Tooltip: ""
+		}
+
+		DevourerOfGods: {
+			Label: "{$Mods.CalamityMod.NPCs.DevourerofGodsHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Yharon: {
+			Label: "{$Mods.CalamityMod.NPCs.Yharon.DisplayName}"
+			Tooltip: ""
+		}
+
+		ExoMechs: {
+			Label: 星流巨械
+			Tooltip: ""
+		}
+
+		SupremeCalamitas: {
+			Label: "{$Mods.CalamityMod.NPCs.SupremeCalamitas.DisplayName}"
+			Tooltip: ""
+		}
+
+		PrimordialWyrm: {
+			Label: "{$Mods.CalamityMod.NPCs.PrimordialWyrmHead.DisplayName}"
+			Tooltip: ""
+		}
+	}
+
+	AiOwner: {
+		Tooltip:
+			'''
+			自动：什么都不改，由你的模组决定。
+			原版：原版的 AI、生命和伤害。灾厄和炼狱的通用规则仍然有效，例如伤害减免、肾上腺素和掉落物。
+			灾厄：需要复仇模式或 Boss Rush。
+			炼狱：需要炼狱模式。
+			灾厄大修：需要残酷世界。
+			'''
+
+		Auto: {
+			Label: 自动
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: 原版
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: 灾厄
+			Tooltip: ""
+		}
+
+		Infernum: {
+			Label: 炼狱
+			Tooltip: ""
+		}
+
+		Overhaul: {
+			Label: 灾厄大修
+			Tooltip: ""
+		}
+	}
+
+	BossChoice: {
+		Tooltip:
+			'''
+			与“所有 Boss”相同：使用最上面的设置。
+			自动：什么都不改，由你的模组决定。
+			原版：原版的 AI、生命和伤害。灾厄和炼狱的通用规则仍然有效，例如伤害减免、肾上腺素和掉落物。
+			灾厄：需要复仇模式或 Boss Rush。
+			炼狱：需要炼狱模式。
+			灾厄大修：需要残酷世界。
+			'''
+
+		UseDefault: {
+			Label: 与“所有 Boss”相同
+			Tooltip: ""
+		}
+
+		Auto: {
+			Label: 自动
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: 原版
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: 灾厄
+			Tooltip: ""
+		}
+
+		Infernum: {
+			Label: 炼狱
+			Tooltip: ""
+		}
+
+		Overhaul: {
+			Label: 灾厄大修
+			Tooltip: ""
+		}
+	}
+
+	MechdusaChoice: {
+		Tooltip:
+			'''
+			与“所有 Boss”相同：使用最上面的设置。
+			自动：什么都不改，由你的模组决定。
+			原版：原版的 AI、生命和伤害。灾厄和炼狱的通用规则仍然有效，例如伤害减免、肾上腺素和掉落物。
+			灾厄：需要复仇模式或 Boss Rush。
+			'''
+
+		UseDefault: {
+			Label: 与“所有 Boss”相同
+			Tooltip: ""
+		}
+
+		Auto: {
+			Label: 自动
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: 原版
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: 灾厄
+			Tooltip: ""
+		}
+	}
+
+	CalamityBossChoice: {
+		Tooltip:
+			'''
+			与“所有 Boss”相同：使用最上面的设置。
+			自动：什么都不改，由你的模组决定。
+			灾厄：对它自己的 Boss 不需要任何模式。
+			炼狱：需要炼狱模式。
+			'''
+
+		UseDefault: {
+			Label: 与“所有 Boss”相同
+			Tooltip: ""
+		}
+
+		Auto: {
+			Label: 自动
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: 灾厄
+			Tooltip: ""
+		}
+
+		Infernum: {
+			Label: 炼狱
+			Tooltip: ""
+		}
+	}
+}
+
+Status: {
+	Description: 查看每个 Boss 正在用谁的 AI，以及哪些 Boss 的血量有变化
+	Title: "Boss AI Choice {0}。所有 Boss：{1}。"
+	InUse: "{0}：{1}。"
+	Pending: "从下一次召唤开始，{0}：{1}。"
+	AddedName: "{0}（{1}）"
+	Refused: "选择对{0}不生效：{1}"
+	OnAuto: "保持自动的 Boss：{0} 个。输入 /bossai all 查看名单。"
+	Life: "血量 x {0}（{1}）：{2}。"
+	LifePending: "从下一次召唤开始，血量 x {0}（{1}）：{2}。"
+	LifeUntouched: "从下一次召唤开始，血量由你的模组决定：{0}。"
+	Many: "{0} 个 Boss，输入 /bossai all 查看名单"
+	Separator: 、
+
+	LifeSource: {
+		Boss: 这个 Boss 的倍数
+		Ai: "{0} AI 的倍数"
+		CalamitysSetting: 灾厄自己的设置
+	}
+
+	OnlyHost: 只有房主可以更改这些设置；服务器没有房主时，由第一个加入的玩家更改。
+	DifferentHere: "{0}在这里的表现与服务器上不同，因为这台电脑上有模组无法控制。详情请看日志。"
+}
+
+Life: {
+	Factor: x {0}
+	SameAsCalamity: 与灾厄的设置相同
+	SameAsAbove: 与上面相同
+}
+
+Reasons: {
+	NotOffered: "{0}没有这个 Boss 的 AI。"
+	DefaultNotOffered: "所有 Boss 的设置是{0}，但这些 Boss 没有它的 AI，所以保持自动。"
+	ModMissing: 没有加载{0}模组。
+	CannotControl: "有模组更新后无法控制，所以什么都没有改：{0}。"
+	PartOfMechdusa: 它现在是机械美杜莎的一部分，以机械美杜莎的选择为准。
+	AddonMissing: "找不到{0}：没有加载它的附加模组，或者它无法使用（原因见日志）。\n在它恢复之前，以设置页面上显示的选项为准。"
+	AddonProblem: "附加模组的这个 AI 在这里无法使用，所以什么都没有改：{0}。"
+	PartOfFight: 它现在属于{0}的战斗，以那个 Boss 的选择为准。
+	OnlyInZenithWorlds: 她只在“get fixed boi”种子的世界里出现。
+
+	ModeOff: {
+		Calamity: 这个世界没有开启复仇模式。
+		Infernum: 这个世界没有开启炼狱模式。
+		Overhaul: 这个世界没有开启残酷世界。
+	}
+}

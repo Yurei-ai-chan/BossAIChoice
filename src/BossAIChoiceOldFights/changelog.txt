@@ -1,0 +1,6 @@
+0.1.0 (beta): first public version.
+- Skeletron Prime with the Twins as helpers, as in Calamity Overhaul until the summer of 2026.
+- Lunatic Cultist with clones and sacrifice, as in Calamity Overhaul until August 2026.
+- Empress of Light with cages and the light bind, as in Calamity Overhaul in August 2026. Its author never finished it. We closed the gaps that we found.
+- Everything was tested automatically with a test mod, multiplayer with one dedicated server and two players on one Windows PC. Not tested: a person fighting a boss from start to end, three or more players, the real internet.
+Full change log: https://github.com/Yurei-ai-chan/BossAIChoice/blob/main/src/BossAIChoiceOldFights/CHANGELOG.md

@@ -1,0 +1,71 @@
+[h1]Who is it? - Boss AI Choice[/h1]
+[b]Pick for each boss whose AI it uses: vanilla, Calamity, Infernum or Calamity Overhaul.[/b]
+[list]
+[*]46 bosses: 19 of vanilla and 27 of Calamity. For the bosses of Calamity you pick Calamity or Infernum, for Mechdusa vanilla or Calamity. The Empress of Light has no AI of Calamity Overhaul.
+[*]The boss gets the AI, life and damage of that mod, without those of the others. General rules of your mods stay.
+[*]On Auto the AI is not changed. Your mods decide.
+[*]Page Boss Life: x 0.1 to x 50, by AI or for a single boss.
+[*]A choice counts from the next spawn. [b]/bossai[/b] shows what each boss uses, and why.
+[/list]
+[b]Modes:[/b] Infernum needs Infernum Mode, Calamity Overhaul needs Brutal World, Calamity needs Revengeance or the Boss Rush for vanilla bosses. Vanilla, and Calamity for its own bosses, need none. To choose freely, turn on Infernum Mode and Brutal World.
+[b]Multiplayer:[/b] all players need the mod. The settings of the server count.
+[b]Beta:[/b] tested only automatically with a test mod. No person has fought a boss from start to end yet. Multiplayer: one dedicated server and two players on one Windows PC. Not tested: three or more players, the real internet. Back up your worlds and characters.
+In-game texts: English and Simplified Chinese. Please do not report problems to the authors of the other mods while this one is on. Not made or endorsed by Re-Logic, the tModLoader team or the authors of the mods named.
+
+[h2]繁體中文[/h2]
+[b]替每個頭目挑一套 AI：原版、災厄、煉獄或災厄大修。[/b]
+[list]
+[*]46 個頭目：原版 19 個，災厄 27 個。災厄頭目可以選災厄或煉獄，機械三王合體可以選原版或災厄。光之女皇沒有災厄大修的 AI。
+[*]AI、生命和傷害都照你選的模組，不混進其他模組的。模組的通用規則還在。
+[*]選「自動」（Auto）時不改 AI，由你的模組決定。
+[*]「頭目血量」（Boss Life）頁：0.1 到 50 倍，可按 AI 或單一頭目設定。
+[*]從下一次出場開始算。[b]/bossai[/b] 顯示每個頭目用誰的 AI 和原因。
+[/list]
+[b]模式：[/b]煉獄要開煉獄模式，災厄大修要開殘酷世界，原版頭目選災厄要開復仇模式或在 Boss Rush 裡。選原版，或災厄頭目選災厄，不用開模式。想自由選擇，請同時開啟煉獄模式和殘酷世界。
+[b]多人：[/b]每個玩家都要裝，以伺服器的設定為準。
+[b]測試版：[/b]只用測試模組自動測過，還沒有真人從頭到尾打過頭目。多人只測過一台專用伺服器和兩位玩家，在同一台 Windows 電腦上。沒測過三人以上和真正的網際網路。請備份世界和角色。
+遊戲內文字只有英文和簡體中文。開著時請別向其他模組的作者回報問題。不是 Re-Logic、tModLoader 團隊或上述模組作者製作，也沒有得到他們的背書。
+
+[h2]简体中文[/h2]
+[b]为每个 Boss 单独选择使用谁的 AI：原版、灾厄、炼狱或灾厄大修。[/b]
+[list]
+[*]46 个 Boss：原版 19 个，灾厄 27 个。灾厄的 Boss 可以选灾厄或炼狱，机械美杜莎可以选原版或灾厄。光之女皇没有灾厄大修的 AI。
+[*]AI、生命和伤害都以你选的模组为准，不叠加其他模组的。模组的通用规则仍然有效。
+[*]选“自动”时不改 AI，由你的模组决定。
+[*]“Boss 血量”页面：x 0.1 到 x 50，可按 AI 或单个 Boss 设置。
+[*]从下一次召唤开始生效。[b]/bossai[/b] 显示每个 Boss 用谁的 AI 和原因。
+[/list]
+[b]模式：[/b]炼狱需要炼狱模式，灾厄大修需要残酷世界，原版 Boss 选灾厄需要复仇模式或 Boss Rush。选原版，或灾厄的 Boss 选灾厄，不需要模式。想自由选择，请同时开启炼狱模式和残酷世界。
+[b]多人：[/b]所有玩家都要安装，以服务器的设置为准。
+[b]测试版：[/b]只用测试模组自动测过，还没有真人从头到尾打过 Boss。多人只测过一台专用服务器和两位玩家，在同一台 Windows 电脑上。没测过三人以上和真正的互联网。请备份世界和角色。
+游戏内文字只有英文和简体中文。开着时请不要向其他模组的作者反馈问题。不是 Re-Logic、tModLoader 团队或上述模组作者制作，也没有得到他们的认可。
+
+[h2]日本語[/h2]
+[b]ボスごとにAIを選べます: バニラ、Calamity、Infernum、Calamity Overhaul。[/b]
+[list]
+[*]46体のボス: バニラ19、Calamity 27。CalamityのボスはCalamityかInfernum、MechdusaはバニラかCalamityを選択。Empress of LightにCalamity OverhaulのAIはありません
+[*]AI、ライフ、ダメージは選んだMODのもの。MODの全体的なルールは残ります
+[*]AutoではAIを変えず、MODに任せます
+[*]Boss Life: AI別かボス別にx 0.1～x 50
+[*]次の出現から有効。[b]/bossai[/b]で現在のAIと理由を表示
+[/list]
+[b]必要なモード:[/b] InfernumはInfernum Mode、Calamity OverhaulはBrutal World、バニラのボスにCalamityならRevengeanceかBoss Rush。バニラと、CalamityのボスのCalamityは不要。自由に選ぶにはInfernum ModeとBrutal Worldをオンに。
+[b]マルチ:[/b] 全員に必要。サーバーの設定が有効。
+[b]ベータ:[/b] テスト用MODによる自動テストのみ。最初から最後まで戦った人はまだいません。マルチはWindows PC 1台で専用サーバー1つと2人だけ。3人以上と実際のインターネットは未確認。ワールドとキャラのバックアップを。
+ゲーム内は英語と簡体字中国語のみ。使用中の問題は他MODの作者に報告しないでください。Re-Logic、tModLoaderチーム、上記MODの作者による制作・公認ではありません。
+
+[h2]한국어[/h2]
+[b]보스마다 누구의 AI를 쓸지 고릅니다: 바닐라, Calamity, Infernum, Calamity Overhaul.[/b]
+[list]
+[*]보스 46개: 바닐라 19, Calamity 27. Calamity 보스는 Calamity나 Infernum, Mechdusa는 바닐라나 Calamity 선택. Empress of Light에는 Calamity Overhaul의 AI가 없음
+[*]AI, 체력, 피해량은 고른 모드의 것. 모드의 일반 규칙은 남음
+[*]Auto는 AI를 바꾸지 않고 모드에 맡김
+[*]Boss Life: AI별 또는 보스별 x 0.1~x 50
+[*]다음 출현부터 적용. [b]/bossai[/b]로 현재 AI와 이유 표시
+[/list]
+[b]필요한 모드(mode):[/b] Infernum은 Infernum Mode, Calamity Overhaul은 Brutal World, 바닐라 보스에 Calamity는 Revengeance나 Boss Rush. 바닐라와 Calamity 보스의 Calamity는 필요 없음. 자유롭게 고르려면 Infernum Mode와 Brutal World를 켜세요.
+[b]멀티:[/b] 모두 설치해야 하며 서버의 설정이 적용됨.
+[b]베타:[/b] 테스트용 모드로 자동 테스트만 했음. 처음부터 끝까지 싸워 본 사람은 아직 없음. 멀티는 Windows PC 한 대에서 전용 서버 하나와 2명만. 3명 이상과 실제 인터넷은 미확인. 월드와 캐릭터를 백업하세요.
+게임 내 텍스트는 영어와 중국어 간체뿐. 사용 중 생긴 문제는 다른 모드 제작자에게 신고하지 마세요. Re-Logic, tModLoader 팀, 위 모드의 제작자가 만들거나 보증한 모드가 아닙니다.
+
+[b]Problems · 問題回報 · 问题反馈 · 不具合 · 문제:[/b] https://github.com/Yurei-ai-chan/BossAIChoice/issues

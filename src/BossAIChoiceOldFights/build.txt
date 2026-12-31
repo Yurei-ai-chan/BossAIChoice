@@ -1,0 +1,8 @@
+displayName = Who is it? - Old Fights (Beta)
+author = Yurei
+version = 0.1.0
+homepage = https://github.com/Yurei-ai-chan/BossAIChoice
+side = Both
+modReferences = BossAIChoice@0.5.0, InnoVault, CalamityOverhaul
+buildIgnore = repo\*, bin\*, obj\*, .vs\*, Properties\*, *.csproj, *.csproj.user, *.sln, *.md, description_workshop.txt, changelog.txt, icon_workshop.png
+includeSource = false

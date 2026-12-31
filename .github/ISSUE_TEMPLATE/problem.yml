@@ -1,0 +1,116 @@
+name: Problem / 問題回報 / 问题反馈 / 不具合 / 문제 신고
+description: A boss with the wrong AI, life or damage, a fight that breaks, a crash, or anything else that looks or behaves wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Any of these languages is fine: English, 繁體中文, 简体中文, 日本語, 한국어.
+        Please remove your user name and all IP addresses from logs before you attach them.
+        Please do not report it to the authors of the other mods while Boss AI Choice is on. The old fights are not supported by the team of Calamity Overhaul either.
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod is it about?
+      options:
+        - "Who is it? - Boss AI Choice"
+        - "Who is it? - Old Fights"
+        - "I am not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: 發生什麼事？你原本預期會怎樣？ / 发生了什么？你原本预期会怎样？ / 何が起きましたか？どうなると思いましたか？ / 무슨 일이 있었나요? 어떻게 될 것으로 예상했나요?
+    validations:
+      required: true
+  - type: input
+    id: boss
+    attributes:
+      label: Which boss, and which choice for it?
+      description: 哪個 Boss？選了什麼？ / 哪个 Boss？选了什么？ / どのボスで、何を選びましたか？ / 어떤 보스이고, 무엇을 선택했나요?
+      placeholder: Skeletron Prime, Overhaul
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty of the world
+      options:
+        - "Classic"
+        - "Expert"
+        - "Master"
+        - "Journey"
+    validations:
+      required: true
+  - type: checkboxes
+    id: modes
+    attributes:
+      label: What is on in this world?
+      options:
+        - label: "Revengeance Mode"
+        - label: "Death Mode"
+        - label: "Infernum Mode"
+        - label: "Brutal World"
+        - label: "Boss Rush, during this fight"
+  - type: input
+    id: seed
+    attributes:
+      label: Special seed of the world, if it has one
+      placeholder: for the worthy, get fixed boi
+  - type: dropdown
+    id: players
+    attributes:
+      label: How do you play?
+      options:
+        - "Single player"
+        - "Multiplayer, dedicated server"
+        - "Multiplayer, Host and Play"
+    validations:
+      required: true
+  - type: input
+    id: count
+    attributes:
+      label: In multiplayer, how many players, and who saw it?
+      placeholder: 3 players; only the two who had joined saw it
+  - type: textarea
+    id: status
+    attributes:
+      label: Output of /bossai all
+      description: Type it in the chat of the game, on a dedicated server "bossai all" in its console. A screenshot is fine.
+    validations:
+      required: true
+  - type: dropdown
+    id: auto
+    attributes:
+      label: Does it also happen with this boss on Auto?
+      description: The choice counts from the next spawn, so call the boss again.
+      options:
+        - "No, only with the choice above"
+        - "Yes, also on Auto"
+        - "I have not tried"
+    validations:
+      required: true
+  - type: dropdown
+    id: without
+    attributes:
+      label: Does it also happen without the mod?
+      options:
+        - "No, only with the mod"
+        - "Yes, also without it"
+        - "I have not tried"
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Versions of tModLoader and the big mods
+      description: Boss AI Choice itself too, and for example Calamity, Infernum, Calamity Overhaul, InnoVault.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: client.log, and in multiplayer also server.log
+      description: From the tModLoader-Logs folder. The game overwrites them at the next start, so copy them first. Remove your user name and all IP addresses, then drag the files in here.

@@ -1,0 +1,114 @@
+// Ported from Calamity Overhaul, MIT License, Copyright 2023 HoCha113 (LICENSE-CalamityOverhaul.txt).
+// Source: Content/NPCs/BrutalNPCs/BrutalEmpressOfLight/States/EmpressIntroState.cs at commit 0d48d1651f.
+
+using InnoVault.PRT;
+using Terraria;
+using Terraria.ID;
+
+namespace BossAIChoiceOldFights.Empress.States;
+
+/// <summary>She gathers out of falling light and cannot be hurt until she has opened.</summary>
+[VaultState((int)EmpressStateIndex.Intro, typeof(EmpressStateContext))]
+internal class EmpressIntroState : EmpressStateBase
+{
+    public override string StateName => "EmpressIntro";
+    public override EmpressStateIndex StateIndex => EmpressStateIndex.Intro;
+
+    private const int GatherEnd = 34;
+    private const int MaterializeEnd = 150;
+    private const int BloomFrame = 152;
+    private const int TotalTime = 192;
+
+    public override void OnEnter(EmpressStateContext context) {
+        base.OnEnter(context);
+        NPC npc = context.Npc;
+        npc.velocity = new Vector2(0f, 4.5f);
+        npc.Opacity = 0f;
+        npc.dontTakeDamage = true;
+        // Not her damage: the game is still making her here. With 0 it leaves her life as it is in a classic world, and her dash never hurts.
+        // The first update takes it away.
+    }
+
+    public override IEmpressState OnUpdate(EmpressStateContext context) {
+        NPC npc = context.Npc;
+        Timer++;
+
+        npc.velocity *= 0.95f;
+        npc.dontTakeDamage = Timer < MaterializeEnd + 20;
+        npc.damage = 0;
+
+        context.Pose = EmpressPose.Spawn;
+        context.PoseTimer = Timer;
+
+        if (Timer == 10) {
+            PlayLocal(SoundID.Item161, npc.Center);
+        }
+
+        if (Timer < GatherEnd) {
+            npc.Opacity = 0f;
+            if (!VaultUtils.isServer && Timer % 2 == 0) {
+                float hue = Main.rand.NextFloat();
+                Vector2 spawn = npc.Center + new Vector2(Main.rand.NextFloat(-420f, 420f), Main.rand.NextFloat(-380f, -120f));
+                PRTLoader.NewParticle<PRT_EmpressPetalDust>(spawn, new Vector2(0f, Main.rand.NextFloat(1.2f, 2.6f)),
+                    EmpressMotion.Prism(hue, 0.6f), Main.rand.NextFloat(0.5f, 0.9f))?.Configure(40, hue);
+            }
+            if (Timer == GatherEnd - 4 && !VaultUtils.isClient) {
+                EmpressCast.Aurora(npc, npc.Center + new Vector2(-320f, -160f), 0.7f, 0.12f, 210, 0);
+                EmpressCast.Aurora(npc, npc.Center + new Vector2(320f, -160f), 3.9f, -0.12f, 210, 0);
+            }
+        }
+        else if (Timer < MaterializeEnd) {
+            npc.Opacity = MathHelper.Clamp((Timer - GatherEnd) / (float)(MaterializeEnd - GatherEnd), 0f, 1f);
+
+            if (!VaultUtils.isServer) {
+                float p = npc.Opacity;
+                if (Main.rand.NextFloat() < 0.35f + p * 0.4f) {
+                    float hue = (Timer / 150f + Main.rand.NextFloat(0.12f)) % 1f;
+                    Vector2 spawn = npc.Center + Main.rand.NextVector2CircularEdge(190f, 220f) * (1.1f - p * 0.5f);
+                    PRTLoader.NewParticle<PRT_EmpressSpark>(spawn, (npc.Center - spawn) * 0.055f,
+                        EmpressMotion.Prism(hue, 0.66f), Main.rand.NextFloat(0.6f, 1.1f))?.Configure(22, hue);
+                }
+                if (Timer % 3 == 0) {
+                    float hue = Main.rand.NextFloat();
+                    PRTLoader.NewParticle<PRT_EmpressPetalDust>(
+                        npc.Center + new Vector2(Main.rand.NextFloat(-150f, 150f), -170f),
+                        new Vector2(0f, Main.rand.NextFloat(1f, 2f)),
+                        EmpressMotion.Prism(hue, 0.6f), Main.rand.NextFloat(0.4f, 0.8f))?.Configure(34, hue);
+                }
+            }
+            context.SetChargeState(3, npc.Opacity * 0.6f);
+        }
+        else {
+            npc.Opacity = 1f;
+        }
+
+        if (Timer == BloomFrame) {
+            EmpressCast.Radiance(npc, npc.Center, 480f, 30, 0.62f);
+            EmpressCast.Radiance(npc, npc.Center, 220f, 22, 0.12f);
+            EmpressMotion.Shake(npc.Center, 6.5f, 20);
+            PlayLocal(SoundID.Item163 with { Volume = 0.9f }, npc.Center);
+            PlayLocal(SoundID.Item161 with { Volume = 0.7f, Pitch = 0.2f }, npc.Center);
+            if (!VaultUtils.isServer) {
+                EmpressScreenFX.PushPrismPulse(npc.Center, 0.7f, 30);
+                for (int i = 0; i < 10; i++) {
+                    float bh = i / 10f;
+                    PRTLoader.NewParticle<PRT_EmpressButterfly>(npc.Center + Main.rand.NextVector2Circular(60f, 60f),
+                        (MathHelper.TwoPi / 10f * i).ToRotationVector2() * Main.rand.NextFloat(2.5f, 5f),
+                        EmpressMotion.Prism(bh, 0.68f), Main.rand.NextFloat(0.6f, 1f))?.Configure(70, bh);
+                }
+            }
+        }
+
+        if (Timer >= TotalTime) {
+            npc.dontTakeDamage = false;
+            return new EmpressConnectorState();
+        }
+        return null;
+    }
+
+    public override void OnExit(EmpressStateContext context) {
+        base.OnExit(context);
+        context.Npc.dontTakeDamage = false;
+        context.Npc.Opacity = 1f;
+    }
+}

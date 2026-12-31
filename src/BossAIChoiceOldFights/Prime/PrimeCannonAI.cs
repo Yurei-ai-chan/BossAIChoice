@@ -1,0 +1,95 @@
+// Ported from Calamity Overhaul, MIT License, Copyright 2023 HoCha113 (LICENSE-CalamityOverhaul.txt).
+// Source: Content/NPCs/BrutalNPCs/BrutalSkeletronPrime/PrimeCannonAI.cs at commit 6e4c39c766.
+
+using Microsoft.Xna.Framework.Graphics;
+using Terraria;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace BossAIChoiceOldFights.Prime;
+
+/// <summary>The cannon: rockets, each of which shows its way with a red line first.</summary>
+internal class PrimeCannonAI : PrimeArm
+{
+    public override int TargetID => NPCID.PrimeCannon;
+    public override bool? CheckDead() => true;
+
+    protected override PrimeArmStateBase CreateInitialState() => new CannonBombardState();
+    protected override int DetonationDelay => 20;
+    protected override int FormationIndex => 1;
+
+    protected override void ArmPreUpdate() {
+        // It turns with the line of the rocket that it is about to shoot.
+        if (FindPrimeCannonOnSpan(out Projectile primeCannonOnSpan)) {
+            npc.rotation = primeCannonOnSpan.rotation - MathHelper.PiOver2;
+        }
+    }
+
+    private bool FindPrimeCannonOnSpan(out Projectile projectile) {
+        projectile = null;
+        int type = ModContent.ProjectileType<PrimeCannonOnSpan>();
+        foreach (var proj in Main.ActiveProjectiles) {
+            if (proj.type != type) {
+                continue;
+            }
+            if (proj.ai[0] == npc.whoAmI && proj.ai[2] == 0) {
+                projectile = proj;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public override bool? Draw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) {
+        if (NPC.IsMechQueenUp) {
+            return true;
+        }
+
+        bool dir = (npc.rotation + MathHelper.PiOver2).ToRotationVector2().X > 0;
+
+        HeadPrimeAI.DrawArm(spriteBatch, npc, screenPos);
+        Texture2D mainValue = OverhaulAssets.Cannon.Value;
+        Texture2D glowValue = OverhaulAssets.CannonGlow.Value;
+
+        float recoil = armContext?.RecoilIntensity ?? 0f;
+        Vector2 aimDirection = armContext?.AimDirection ?? Vector2.UnitX;
+
+        Vector2 recoilOffset = Vector2.Zero;
+        if (recoil > 1f) {
+            recoilOffset = -aimDirection * (recoil * 2f);
+            recoilOffset += Main.rand.NextVector2Circular(recoil * 0.5f, recoil * 0.5f);
+        }
+
+        Vector2 drawPos = npc.Center - Main.screenPosition + recoilOffset;
+
+        int controllerId = (int)npc.ai[PrimeAiSlots.ArmHeadIndex];
+        Rectangle cannonRect = mainValue.Bounds;
+        Vector2 cannonOrigin = mainValue.Size() / 2;
+        SpriteEffects cannonFx = dir ? SpriteEffects.None : SpriteEffects.FlipHorizontally;
+
+        MechBossThermalRenderer.DrawOutlineHaloByController(spriteBatch, mainValue, drawPos, cannonRect,
+            npc.rotation, cannonOrigin, npc.scale, cannonFx, controllerId);
+
+        bool shaderApplied = MechBossThermalRenderer.BeginThermalShaderByController(
+            spriteBatch, mainValue, cannonRect, controllerId, seed: (npc.whoAmI % 64) / 64f);
+        spriteBatch.Draw(mainValue, drawPos, null, drawColor,
+            npc.rotation, cannonOrigin, npc.scale, cannonFx, 0);
+        if (shaderApplied) {
+            MechBossThermalRenderer.EndThermalShader(spriteBatch);
+        }
+
+        bool isFiring = recoil > 0.5f;
+        float glowIntensity = isFiring ? MathHelper.Clamp(1.0f + recoil * 0.1f, 1.0f, 1.5f) : 1.0f;
+        Color glowColor = Color.White * glowIntensity;
+        if (isFiring) {
+            glowColor = Color.Lerp(Color.White, Color.OrangeRed, recoil / 15f) * glowIntensity;
+        }
+
+        Main.EntitySpriteDraw(glowValue, drawPos, null, glowColor,
+            npc.rotation, cannonOrigin, npc.scale, cannonFx, 0);
+
+        return false;
+    }
+
+    public override bool PostDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => !NPC.IsMechQueenUp;
+}

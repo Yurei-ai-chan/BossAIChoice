@@ -1,0 +1,724 @@
+Configs: {
+	ChoiceConfig: {
+		DisplayName: Whose AI Each Boss Uses
+
+		Headers: {
+			HowItWorks:
+				'''
+				A choice counts from the next spawn, never in the middle of a fight.
+				It needs the mode of that mod in your world.
+				To choose freely, turn on both Infernum Mode and Brutal World.
+				In multiplayer the settings of the server count for everybody. Only the host can change them.
+				Chat command: /bossai shows what each boss uses, and why.
+				'''
+
+			VanillaBosses: Vanilla Bosses
+
+			CalamityBosses: Bosses of Calamity
+		}
+
+		Default: {
+			Label: All Bosses
+			Tooltip:
+				'''
+				For every boss below that has no choice of its own.
+				A boss that does not have this AI stays on Auto, such as Vanilla for a boss of Calamity.
+				Auto: nothing is changed, your mods decide.
+				Vanilla: the original AI, life and damage. General rules of Calamity and Infernum stay, such as damage reduction, Adrenaline and loot.
+				Calamity: needs Revengeance Mode or the Boss Rush.
+				Infernum: needs Infernum Mode.
+				Calamity Overhaul: needs Brutal World.
+				'''
+		}
+
+		KingSlime: {
+			Label: "{$NPCName.KingSlime}"
+			Tooltip: ""
+		}
+
+		EyeOfCthulhu: {
+			Label: "{$NPCName.EyeofCthulhu}"
+			Tooltip: ""
+		}
+
+		EaterOfWorlds: {
+			Label: "{$NPCName.EaterofWorldsHead}"
+			Tooltip: ""
+		}
+
+		BrainOfCthulhu: {
+			Label: "{$NPCName.BrainofCthulhu}"
+			Tooltip: ""
+		}
+
+		QueenBee: {
+			Label: "{$NPCName.QueenBee}"
+			Tooltip: ""
+		}
+
+		Skeletron: {
+			Label: "{$NPCName.SkeletronHead}"
+			Tooltip: "In multiplayer Calamity has no AI of its own for this boss. He then fights with the vanilla one, but with Calamity's life and damage."
+		}
+
+		Deerclops: {
+			Label: "{$NPCName.Deerclops}"
+			Tooltip: ""
+		}
+
+		WallOfFlesh: {
+			Label: "{$NPCName.WallofFlesh}"
+			Tooltip: ""
+		}
+
+		QueenSlime: {
+			Label: "{$NPCName.QueenSlimeBoss}"
+			Tooltip: ""
+		}
+
+		Twins: {
+			Label: The Twins
+			Tooltip: ""
+		}
+
+		Destroyer: {
+			Label: "{$NPCName.TheDestroyer}"
+			Tooltip: ""
+		}
+
+		SkeletronPrime: {
+			Label: "{$NPCName.SkeletronPrime}"
+			Tooltip: ""
+		}
+
+		Mechdusa: {
+			Label: Mechdusa
+			Tooltip:
+				'''
+				The Twins, The Destroyer and Skeletron Prime joined into one. She only comes in worlds with the "get fixed boi" seed, and this counts until nothing of her is left.
+				Infernum turns its mode off in these worlds. With Calamity Overhaul, The Destroyer does not join the others. So neither can be chosen.
+				'''
+		}
+
+		Plantera: {
+			Label: "{$NPCName.Plantera}"
+			Tooltip: ""
+		}
+
+		Golem: {
+			Label: "{$NPCName.Golem}"
+			Tooltip: ""
+		}
+
+		DukeFishron: {
+			Label: "{$NPCName.DukeFishron}"
+			Tooltip: ""
+		}
+
+		EmpressOfLight: {
+			Label: "{$NPCName.HallowBoss}"
+			Tooltip: ""
+		}
+
+		LunaticCultist: {
+			Label: "{$NPCName.CultistBoss}"
+			Tooltip: ""
+		}
+
+		MoonLord: {
+			Label: "{$NPCName.MoonLordHead}"
+			Tooltip: ""
+		}
+
+		DesertScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.DesertScourgeHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Crabulon: {
+			Label: "{$Mods.CalamityMod.NPCs.Crabulon.DisplayName}"
+			Tooltip: ""
+		}
+
+		HiveMind: {
+			Label: "{$Mods.CalamityMod.NPCs.HiveMind.DisplayName}"
+			Tooltip: ""
+		}
+
+		Perforators: {
+			Label: The Perforators
+			Tooltip: ""
+		}
+
+		SlimeGod: {
+			Label: "{$Mods.CalamityMod.NPCs.SlimeGodCore.DisplayName}"
+			Tooltip: ""
+		}
+
+		Cryogen: {
+			Label: "{$Mods.CalamityMod.NPCs.Cryogen.DisplayName}"
+			Tooltip: ""
+		}
+
+		AquaticScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.AquaticScourgeHead.DisplayName}"
+			Tooltip: It also swims around in the Sulphurous Sea without a fight. A new choice waits until that one is gone too.
+		}
+
+		BrimstoneElemental: {
+			Label: "{$Mods.CalamityMod.NPCs.BrimstoneElemental.DisplayName}"
+			Tooltip: ""
+		}
+
+		CalamitasClone: {
+			Label: "{$Mods.CalamityMod.NPCs.CalamitasClone.DisplayName}"
+			Tooltip: ""
+		}
+
+		Leviathan: {
+			Label: The Leviathan and Anahita
+			Tooltip: ""
+		}
+
+		AstrumAureus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumAureus.DisplayName}"
+			Tooltip: ""
+		}
+
+		PlaguebringerGoliath: {
+			Label: "{$Mods.CalamityMod.NPCs.PlaguebringerGoliath.DisplayName}"
+			Tooltip: ""
+		}
+
+		Ravager: {
+			Label: "{$Mods.CalamityMod.NPCs.RavagerBody.DisplayName}"
+			Tooltip: ""
+		}
+
+		AstrumDeus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumDeusHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		ProfanedGuardians: {
+			Label: Profaned Guardians
+			Tooltip: ""
+		}
+
+		Dragonfolly: {
+			Label: "{$Mods.CalamityMod.NPCs.Dragonfolly.DisplayName}"
+			Tooltip: ""
+		}
+
+		Providence: {
+			Label: "{$Mods.CalamityMod.NPCs.Providence.DisplayName}"
+			Tooltip: With Infernum's AI, the Profaned Core does not call her by itself. Take it to the altar in the Profaned Garden.
+		}
+
+		CeaselessVoid: {
+			Label: "{$Mods.CalamityMod.NPCs.CeaselessVoid.DisplayName}"
+			Tooltip: With Infernum's AI it also waits in the dungeon without a fight. One that is only waiting leaves the world when you change to Calamity.
+		}
+
+		StormWeaver: {
+			Label: "{$Mods.CalamityMod.NPCs.StormWeaverHead.DisplayName}"
+			Tooltip: With Infernum's AI it also flies around in the sky without a fight. One that is only waiting leaves the world when you change to Calamity.
+		}
+
+		Signus: {
+			Label: "{$Mods.CalamityMod.NPCs.Signus.DisplayName}"
+			Tooltip: With Infernum's AI it also wanders around without a fight. One that is only waiting leaves the world when you change to Calamity. The meeting in the Profaned Garden happens only once in each world, and this can use it up. After that, Signus only comes when you call it.
+		}
+
+		Polterghast: {
+			Label: "{$Mods.CalamityMod.NPCs.Polterghast.DisplayName}"
+			Tooltip: ""
+		}
+
+		OldDuke: {
+			Label: "{$Mods.CalamityMod.NPCs.OldDuke.DisplayName}"
+			Tooltip: The story of Calamity Overhaul comes first. As long as it goes on, he may talk or leave instead of fighting, whatever is set here.
+		}
+
+		DevourerOfGods: {
+			Label: "{$Mods.CalamityMod.NPCs.DevourerofGodsHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Yharon: {
+			Label: "{$Mods.CalamityMod.NPCs.Yharon.DisplayName}"
+			Tooltip: ""
+		}
+
+		ExoMechs: {
+			Label: The Exo Mechs
+			Tooltip: Together with Draedon. A new choice waits until he has left too.
+		}
+
+		SupremeCalamitas: {
+			Label: "{$Mods.CalamityMod.NPCs.SupremeCalamitas.DisplayName}"
+			Tooltip: ""
+		}
+
+		PrimordialWyrm: {
+			Label: "{$Mods.CalamityMod.NPCs.PrimordialWyrmHead.DisplayName}"
+			Tooltip: ""
+		}
+	}
+
+	LifeConfig: {
+		DisplayName: Boss Life
+
+		Headers: {
+			HowItWorks:
+				'''
+				What the life of a boss is multiplied with. It counts from the next spawn, never in the middle of a fight.
+				First the number of the boss counts, then the number of the AI that it has.
+				Calamity's setting Boss Health Boost Percentage stays as it is, and counts for every boss without a number here. That now includes the bosses of Infernum.
+				A number here replaces it. The two are never multiplied together.
+				With Infernum's AI, x 1 is the life that Infernum gives the boss.
+				In multiplayer the settings of the server count for everybody. Only the host can change them.
+				'''
+
+			VanillaBosses: Vanilla Bosses
+
+			CalamityBosses: Bosses of Calamity
+		}
+
+		Vanilla: {
+			Label: Vanilla
+			Tooltip: For every boss that has the original AI now, also on Auto. A number of its own comes first.
+		}
+
+		Calamity: {
+			Label: Calamity
+			Tooltip: For every boss that has Calamity's AI now, also on Auto. A number of its own comes first.
+		}
+
+		Infernum: {
+			Label: Infernum
+			Tooltip: For every boss that has Infernum's AI now, also on Auto. A number of its own comes first. It also counts for bosses with Infernum's AI that are not on this page, such as the Great Sand Shark.
+		}
+
+		Overhaul: {
+			Label: Calamity Overhaul
+			Tooltip: For every boss that has Calamity Overhaul's AI now, also on Auto. A number of its own comes first.
+		}
+
+		KingSlime: {
+			Label: "{$NPCName.KingSlime}"
+			Tooltip: ""
+		}
+
+		EyeOfCthulhu: {
+			Label: "{$NPCName.EyeofCthulhu}"
+			Tooltip: ""
+		}
+
+		EaterOfWorlds: {
+			Label: "{$NPCName.EaterofWorldsHead}"
+			Tooltip: ""
+		}
+
+		BrainOfCthulhu: {
+			Label: "{$NPCName.BrainofCthulhu}"
+			Tooltip: ""
+		}
+
+		QueenBee: {
+			Label: "{$NPCName.QueenBee}"
+			Tooltip: ""
+		}
+
+		Skeletron: {
+			Label: "{$NPCName.SkeletronHead}"
+			Tooltip: ""
+		}
+
+		Deerclops: {
+			Label: "{$NPCName.Deerclops}"
+			Tooltip: ""
+		}
+
+		WallOfFlesh: {
+			Label: "{$NPCName.WallofFlesh}"
+			Tooltip: ""
+		}
+
+		QueenSlime: {
+			Label: "{$NPCName.QueenSlimeBoss}"
+			Tooltip: ""
+		}
+
+		Twins: {
+			Label: The Twins
+			Tooltip: ""
+		}
+
+		Destroyer: {
+			Label: "{$NPCName.TheDestroyer}"
+			Tooltip: ""
+		}
+
+		SkeletronPrime: {
+			Label: "{$NPCName.SkeletronPrime}"
+			Tooltip: ""
+		}
+
+		Mechdusa: {
+			Label: Mechdusa
+			Tooltip: ""
+		}
+
+		Plantera: {
+			Label: "{$NPCName.Plantera}"
+			Tooltip: ""
+		}
+
+		Golem: {
+			Label: "{$NPCName.Golem}"
+			Tooltip: ""
+		}
+
+		DukeFishron: {
+			Label: "{$NPCName.DukeFishron}"
+			Tooltip: ""
+		}
+
+		EmpressOfLight: {
+			Label: "{$NPCName.HallowBoss}"
+			Tooltip: ""
+		}
+
+		LunaticCultist: {
+			Label: "{$NPCName.CultistBoss}"
+			Tooltip: ""
+		}
+
+		MoonLord: {
+			Label: "{$NPCName.MoonLordHead}"
+			Tooltip: ""
+		}
+
+		DesertScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.DesertScourgeHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Crabulon: {
+			Label: "{$Mods.CalamityMod.NPCs.Crabulon.DisplayName}"
+			Tooltip: ""
+		}
+
+		HiveMind: {
+			Label: "{$Mods.CalamityMod.NPCs.HiveMind.DisplayName}"
+			Tooltip: ""
+		}
+
+		Perforators: {
+			Label: The Perforators
+			Tooltip: ""
+		}
+
+		SlimeGod: {
+			Label: "{$Mods.CalamityMod.NPCs.SlimeGodCore.DisplayName}"
+			Tooltip: ""
+		}
+
+		Cryogen: {
+			Label: "{$Mods.CalamityMod.NPCs.Cryogen.DisplayName}"
+			Tooltip: ""
+		}
+
+		AquaticScourge: {
+			Label: "{$Mods.CalamityMod.NPCs.AquaticScourgeHead.DisplayName}"
+			Tooltip: Calamity's setting never counts for this boss, with or without this mod. A number here or for its AI does.
+		}
+
+		BrimstoneElemental: {
+			Label: "{$Mods.CalamityMod.NPCs.BrimstoneElemental.DisplayName}"
+			Tooltip: ""
+		}
+
+		CalamitasClone: {
+			Label: "{$Mods.CalamityMod.NPCs.CalamitasClone.DisplayName}"
+			Tooltip: ""
+		}
+
+		Leviathan: {
+			Label: The Leviathan and Anahita
+			Tooltip: ""
+		}
+
+		AstrumAureus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumAureus.DisplayName}"
+			Tooltip: ""
+		}
+
+		PlaguebringerGoliath: {
+			Label: "{$Mods.CalamityMod.NPCs.PlaguebringerGoliath.DisplayName}"
+			Tooltip: ""
+		}
+
+		Ravager: {
+			Label: "{$Mods.CalamityMod.NPCs.RavagerBody.DisplayName}"
+			Tooltip: ""
+		}
+
+		AstrumDeus: {
+			Label: "{$Mods.CalamityMod.NPCs.AstrumDeusHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		ProfanedGuardians: {
+			Label: Profaned Guardians
+			Tooltip: ""
+		}
+
+		Dragonfolly: {
+			Label: "{$Mods.CalamityMod.NPCs.Dragonfolly.DisplayName}"
+			Tooltip: ""
+		}
+
+		Providence: {
+			Label: "{$Mods.CalamityMod.NPCs.Providence.DisplayName}"
+			Tooltip: ""
+		}
+
+		CeaselessVoid: {
+			Label: "{$Mods.CalamityMod.NPCs.CeaselessVoid.DisplayName}"
+			Tooltip: ""
+		}
+
+		StormWeaver: {
+			Label: "{$Mods.CalamityMod.NPCs.StormWeaverHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Signus: {
+			Label: "{$Mods.CalamityMod.NPCs.Signus.DisplayName}"
+			Tooltip: ""
+		}
+
+		Polterghast: {
+			Label: "{$Mods.CalamityMod.NPCs.Polterghast.DisplayName}"
+			Tooltip: ""
+		}
+
+		OldDuke: {
+			Label: "{$Mods.CalamityMod.NPCs.OldDuke.DisplayName}"
+			Tooltip: ""
+		}
+
+		DevourerOfGods: {
+			Label: "{$Mods.CalamityMod.NPCs.DevourerofGodsHead.DisplayName}"
+			Tooltip: ""
+		}
+
+		Yharon: {
+			Label: "{$Mods.CalamityMod.NPCs.Yharon.DisplayName}"
+			Tooltip: ""
+		}
+
+		ExoMechs: {
+			Label: The Exo Mechs
+			Tooltip: ""
+		}
+
+		SupremeCalamitas: {
+			Label: "{$Mods.CalamityMod.NPCs.SupremeCalamitas.DisplayName}"
+			Tooltip: ""
+		}
+
+		PrimordialWyrm: {
+			Label: "{$Mods.CalamityMod.NPCs.PrimordialWyrmHead.DisplayName}"
+			Tooltip: ""
+		}
+	}
+
+	AiOwner: {
+		Tooltip:
+			'''
+			Auto: nothing is changed, your mods decide.
+			Vanilla: the original AI, life and damage. General rules of Calamity and Infernum stay, such as damage reduction, Adrenaline and loot.
+			Calamity: needs Revengeance Mode or the Boss Rush.
+			Infernum: needs Infernum Mode.
+			Calamity Overhaul: needs Brutal World.
+			'''
+
+		Auto: {
+			Label: Auto
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: Vanilla
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: Calamity
+			Tooltip: ""
+		}
+
+		Infernum: {
+			Label: Infernum
+			Tooltip: ""
+		}
+
+		Overhaul: {
+			Label: Calamity Overhaul
+			Tooltip: ""
+		}
+	}
+
+	BossChoice: {
+		Tooltip:
+			'''
+			Same as All Bosses: what is set at the top.
+			Auto: nothing is changed, your mods decide.
+			Vanilla: the original AI, life and damage. General rules of Calamity and Infernum stay, such as damage reduction, Adrenaline and loot.
+			Calamity: needs Revengeance Mode or the Boss Rush.
+			Infernum: needs Infernum Mode.
+			Calamity Overhaul: needs Brutal World.
+			'''
+
+		UseDefault: {
+			Label: Same as All Bosses
+			Tooltip: ""
+		}
+
+		Auto: {
+			Label: Auto
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: Vanilla
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: Calamity
+			Tooltip: ""
+		}
+
+		Infernum: {
+			Label: Infernum
+			Tooltip: ""
+		}
+
+		Overhaul: {
+			Label: Calamity Overhaul
+			Tooltip: ""
+		}
+	}
+
+	MechdusaChoice: {
+		Tooltip:
+			'''
+			Same as All Bosses: what is set at the top.
+			Auto: nothing is changed, your mods decide.
+			Vanilla: the original AI, life and damage. General rules of Calamity and Infernum stay, such as damage reduction, Adrenaline and loot.
+			Calamity: needs Revengeance Mode or the Boss Rush.
+			'''
+
+		UseDefault: {
+			Label: Same as All Bosses
+			Tooltip: ""
+		}
+
+		Auto: {
+			Label: Auto
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: Vanilla
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: Calamity
+			Tooltip: ""
+		}
+	}
+
+	CalamityBossChoice: {
+		Tooltip:
+			'''
+			Same as All Bosses: what is set at the top.
+			Auto: nothing is changed, your mods decide.
+			Calamity: needs no mode for its own bosses.
+			Infernum: needs Infernum Mode.
+			'''
+
+		UseDefault: {
+			Label: Same as All Bosses
+			Tooltip: ""
+		}
+
+		Auto: {
+			Label: Auto
+			Tooltip: ""
+		}
+
+		Calamity: {
+			Label: Calamity
+			Tooltip: ""
+		}
+
+		Infernum: {
+			Label: Infernum
+			Tooltip: ""
+		}
+	}
+}
+
+Status: {
+	Description: Shows whose AI each boss uses, and which bosses have more or less life
+	Title: "Boss AI Choice {0}. All bosses: {1}."
+	InUse: "{0}: {1}."
+	Pending: "From the next spawn, {0}: {1}."
+	AddedName: "{0} ({1})"
+	Refused: "The choice does not count for {0}: {1}"
+	OnAuto: "Bosses on Auto: {0}. /bossai all names them."
+	Life: "Life x {0} ({1}): {2}."
+	LifePending: "From the next spawn, life x {0} ({1}): {2}."
+	LifeUntouched: "From the next spawn, life as your mods set it: {0}."
+	Many: "{0} bosses, /bossai all names them"
+	Separator: ", "
+
+	LifeSource: {
+		Boss: set for the boss
+		Ai: set for the AI of {0}
+		CalamitysSetting: Calamity's own setting
+	}
+
+	OnlyHost: Only the host can change these settings, or the first player of a server without one.
+	DifferentHere: "{0} runs differently here than on the server, because a mod on this computer cannot be controlled. The log says which."
+}
+
+Life: {
+	Factor: x {0}
+	SameAsCalamity: as in Calamity's setting
+	SameAsAbove: as above
+}
+
+Reasons: {
+	NotOffered: "{0} has no AI for this boss."
+	DefaultNotOffered: "{0} is set for all bosses, but has no AI for these. They stay on Auto."
+	ModMissing: The mod {0} is not loaded.
+	CannotControl: "Another mod has changed and cannot be controlled, so nothing is touched: {0}."
+	PartOfMechdusa: It is a part of Mechdusa now, so her choice counts.
+	AddonMissing: "{0} is not there: its add-on is not loaded, or the log says why it cannot be used. \nUntil it is back, the option on the settings page counts."
+	AddonProblem: "This AI from an add-on cannot work here, so nothing is touched: {0}."
+	PartOfFight: It belongs to the fight of {0} now, so the choice for that boss counts.
+	OnlyInZenithWorlds: She only comes in worlds with the "get fixed boi" seed.
+
+	ModeOff: {
+		Calamity: Revengeance Mode is off in this world.
+		Infernum: Infernum Mode is off in this world.
+		Overhaul: Brutal World is off in this world.
+	}
+}

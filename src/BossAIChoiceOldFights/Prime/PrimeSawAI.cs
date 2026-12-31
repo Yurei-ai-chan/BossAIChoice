@@ -1,0 +1,83 @@
+// Ported from Calamity Overhaul, MIT License, Copyright 2023 HoCha113 (LICENSE-CalamityOverhaul.txt).
+// Source: Content/NPCs/BrutalNPCs/BrutalSkeletronPrime/PrimeSawAI.cs at commit 6e4c39c766.
+
+using Microsoft.Xna.Framework.Graphics;
+using Terraria;
+using Terraria.Audio;
+using Terraria.ID;
+
+namespace BossAIChoiceOldFights.Prime;
+
+/// <summary>The saw: dashes at the player, circles around them and drills.</summary>
+internal class PrimeSawAI : PrimeArm
+{
+    public override int TargetID => NPCID.PrimeSaw;
+    public override bool? CheckDead() => true;
+
+    protected override PrimeArmStateBase CreateInitialState() => new SawIdleState();
+    protected override int DetonationDelay => 44;
+    protected override int FormationIndex => 2;
+
+    protected override void ArmPreUpdate() {
+        armContext.SpinSpeed = MathHelper.Lerp(armContext.SpinSpeed, armContext.TargetSpinSpeed, 0.08f);
+        if (!VaultUtils.isServer && armContext.SpinSpeed > 0.6f && Main.GameUpdateCount % 40 == 0) {
+            SoundEngine.PlaySound(SoundID.Item23 with { Volume = 0.4f, Pitch = armContext.SpinSpeed * 0.5f }, npc.Center);
+        }
+
+        if (!VaultUtils.isClient && armStateMachine.CurrentState is not SawRecoveryState) {
+            Vector2 anchor = head.Center + new Vector2(-200f * armContext.Side, 230f - head.height * 0.5f);
+            if (npc.Distance(anchor) > 800f) {
+                armStateMachine.ChangeState(new SawRecoveryState());
+                npc.netUpdate = true;
+            }
+        }
+    }
+
+    protected override void ArmPostUpdate() {
+        int interval = (int)MathHelper.Clamp(9f - armContext.SpinSpeed * 7f, 2f, 9f);
+        if (Main.GameUpdateCount % interval == 0 && ++frame > 1) {
+            frame = 0;
+        }
+    }
+
+    public override bool? Draw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) {
+        if (NPC.IsMechQueenUp) {
+            return true;
+        }
+        HeadPrimeAI.DrawArm(spriteBatch, npc, screenPos);
+        Texture2D mainValue = OverhaulAssets.Saw.Value;
+        Texture2D glowValue = OverhaulAssets.SawGlow.Value;
+        float drawRot = npc.rotation;
+        Vector2 sawDrawPos = npc.Center - Main.screenPosition;
+        Rectangle sawRect = mainValue.GetRectangle(frame, 2);
+        Vector2 sawOrigin = VaultUtils.GetOrig(mainValue, 2);
+        float spinSpeed = armContext?.SpinSpeed ?? 0f;
+
+        if (npc.velocity.LengthSquared() > 36f) {
+            Vector2 velDir = npc.velocity * 0.45f;
+            for (int i = 1; i <= 3; i++) {
+                Color trailColor = drawColor * (0.32f - i * 0.09f);
+                Main.EntitySpriteDraw(mainValue, sawDrawPos - velDir * i, sawRect,
+                    trailColor, drawRot, sawOrigin, npc.scale, SpriteEffects.None, 0);
+            }
+        }
+
+        int controllerId = (int)npc.ai[PrimeAiSlots.ArmHeadIndex];
+        MechBossThermalRenderer.DrawOutlineHaloByController(spriteBatch, mainValue, sawDrawPos, sawRect,
+            drawRot, sawOrigin, npc.scale, SpriteEffects.None, controllerId);
+
+        bool shaderApplied = MechBossThermalRenderer.BeginThermalShaderByController(
+            spriteBatch, mainValue, sawRect, controllerId, seed: (npc.whoAmI % 64) / 64f);
+        spriteBatch.Draw(mainValue, sawDrawPos, sawRect,
+            drawColor, drawRot, sawOrigin, npc.scale, SpriteEffects.None, 0);
+        if (shaderApplied) {
+            MechBossThermalRenderer.EndThermalShader(spriteBatch);
+        }
+
+        Main.EntitySpriteDraw(glowValue, sawDrawPos, sawRect,
+            Color.White * (0.8f + spinSpeed * 0.2f), drawRot, sawOrigin, npc.scale, SpriteEffects.None, 0);
+        return false;
+    }
+
+    public override bool PostDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => !NPC.IsMechQueenUp;
+}

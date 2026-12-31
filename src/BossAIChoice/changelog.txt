@@ -1,0 +1,7 @@
+0.5.0 (beta): first public version.
+- Pick for each of 46 bosses whose AI it uses: vanilla, Calamity, Infernum or Calamity Overhaul. On Auto the AI is not changed.
+- The page Boss Life sets the life of bosses, from x 0.1 to x 50.
+- Works in single player and in multiplayer. All players need the mod, and the settings of the server count.
+- An add-on can bring more AIs for a boss, such as Old Fights.
+- Everything was tested automatically with a test mod, multiplayer with one dedicated server and two players on one Windows PC. Not tested: a person fighting a boss from start to end, three or more players, the real internet.
+Full change log: https://github.com/Yurei-ai-chan/BossAIChoice/blob/main/src/BossAIChoice/CHANGELOG.md

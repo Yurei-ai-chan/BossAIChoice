@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Optimize>true</Optimize>
+    <!-- "dotnet run" passes this on, so no local path ends up in a file. -->
+    <RunArguments>"$(TModLoaderDir)"</RunArguments>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\BossAIChoice\Core\*.cs" LinkBase="Core" />
+    <Compile Include="..\..\src\BossAIChoice\Adapters\*.cs" LinkBase="Adapters" />
+    <Compile Include="..\..\src\BossAIChoice\*.cs" LinkBase="Mod" />
+    <Compile Include="..\GuardTests\InstalledMods.cs" Link="InstalledMods.cs" />
+    <Compile Include="..\..\src\BossAIChoiceOldFights\Prime\PrimeNumbers.cs" LinkBase="OldFights" />
+    <Compile Include="..\..\src\BossAIChoiceOldFights\Cultist\CultistNumbers.cs" LinkBase="OldFights" />
+    <Compile Include="..\..\src\BossAIChoiceOldFights\Empress\EmpressNumbers.cs" LinkBase="OldFights" />
+    <Compile Include="..\..\src\BossAIChoiceOldFights\Empress\Core\EmpressOrder.cs" LinkBase="OldFights" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Empress\EmpressAssets.cs" Link="OldFights\EmpressAssets.cs.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Empress\Effects\*.fxc" LinkBase="OldFights" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Cultist\CultistAssets.cs" Link="OldFights\CultistAssets.cs.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Cultist\Effects\*.fxc" LinkBase="OldFights" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Prime\OverhaulAssets.cs" Link="OldFights\OverhaulAssets.cs.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Prime\PrimeTexts.cs" Link="OldFights\PrimeTexts.cs.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoiceOldFights\Localization\*.hjson" LinkBase="OldFights" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoice\build.txt" Link="build.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\BossAIChoice\Localization\*.hjson" LinkBase="Localization" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(TModLoaderDir)\Libraries\mono.cecil\*\lib\netstandard2.0\Mono.Cecil.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\monomod.*\*\lib\net8.0\*.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\hjson\*\lib\*\Hjson.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\newtonsoft.json\*\lib\net6.0\Newtonsoft.Json.dll" />
+    <!-- Game assemblies are never copied; the tests load them from the install folder. -->
+    <Reference Include="$(TModLoaderDir)\tModLoader.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\FNA\*\FNA.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\ReLogic\*\ReLogic.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\log4net\*\log4net.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,90 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="$(TModLoaderDir)\tMLMod.targets" />
+  <PropertyGroup>
+    <AssemblyName>BossAIChoiceOldFights</AssemblyName>
+    <RootNamespace>BossAIChoiceOldFights</RootNamespace>
+    <!-- Where the Steam Workshop puts InnoVault. If it is somewhere else, set InnoVaultDir in local.props. -->
+    <InnoVaultDir Condition="'$(InnoVaultDir)' == ''">$(TModLoaderDir)\..\..\workshop\content\1281930\3338554501</InnoVaultDir>
+    <InnoVaultDll>$(MSBuildProjectDirectory)\obj\InnoVault\InnoVault.dll</InnoVaultDll>
+  </PropertyGroup>
+
+  <!-- Only for the compiler. In the game both come from the mods themselves (modReferences in build.txt). Build Boss AI Choice first. -->
+  <ItemGroup>
+    <Reference Include="BossAIChoice" HintPath="..\BossAIChoice\bin\$(Configuration)\net8.0\BossAIChoice.dll" Private="false" />
+    <Reference Include="InnoVault" HintPath="$(InnoVaultDll)" Private="false" />
+  </ItemGroup>
+
+  <Target Name="TakeInnoVault" BeforeTargets="ResolveAssemblyReferences">
+    <TakeDllFromMod Folder="$(InnoVaultDir)" Mod="InnoVault" Output="$(InnoVaultDll)" />
+  </Target>
+
+  <!-- A .tmod file: "TMOD", version of tModLoader, hash (20), signature (256), length, name, version, then the list of files and their data. -->
+  <UsingTask TaskName="TakeDllFromMod" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Folder ParameterType="System.String" Required="true" />
+      <Mod ParameterType="System.String" Required="true" />
+      <Output ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.IO.Compression" />
+      <Using Namespace="System.Linq" />
+      <Code Type="Fragment" Language="cs">
+        <![CDATA[
+        // One folder for each version of tModLoader. The newest one counts.
+        string package = !Directory.Exists(Folder) ? null : Directory.GetFiles(Folder, Mod + ".tmod", SearchOption.AllDirectories)
+            .OrderByDescending(file => { Version version; return Version.TryParse(Path.GetFileName(Path.GetDirectoryName(file)), out version) ? version : new Version(0, 0); })
+            .FirstOrDefault();
+        if (package == null)
+        {
+            Log.LogError(Mod + ".tmod is not in " + Folder);
+            return false;
+        }
+        using (var reader = new BinaryReader(File.OpenRead(package)))
+        {
+            if (new string(reader.ReadChars(4)) != "TMOD")
+            {
+                Log.LogError(package + " is not a mod.");
+                return false;
+            }
+            reader.ReadString();
+            reader.ReadBytes(20 + 256 + 4);
+            reader.ReadString();
+            reader.ReadString();
+            long offset = 0;
+            long start = -1;
+            int length = 0, packed = 0;
+            for (int left = reader.ReadInt32(); left > 0; left--)
+            {
+                string name = reader.ReadString();
+                int fileLength = reader.ReadInt32();
+                int filePacked = reader.ReadInt32();
+                if (name == Mod + ".dll")
+                {
+                    start = offset;
+                    length = fileLength;
+                    packed = filePacked;
+                }
+                offset += filePacked;
+            }
+            if (start < 0)
+            {
+                Log.LogError(package + " has no " + Mod + ".dll.");
+                return false;
+            }
+            reader.BaseStream.Position += start;
+            var data = new MemoryStream(reader.ReadBytes(packed));
+            var dll = new MemoryStream();
+            if (length == packed)
+                data.CopyTo(dll);
+            else
+                new DeflateStream(data, CompressionMode.Decompress).CopyTo(dll);
+            Directory.CreateDirectory(Path.GetDirectoryName(Output));
+            if (!File.Exists(Output) || !File.ReadAllBytes(Output).SequenceEqual(dll.ToArray()))
+                File.WriteAllBytes(Output, dll.ToArray());
+        }
+        ]]>
+      </Code>
+    </Task>
+  </UsingTask>
+</Project>

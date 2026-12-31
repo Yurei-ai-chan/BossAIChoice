@@ -1,0 +1,58 @@
+// Ported from Calamity Overhaul, MIT License, Copyright 2023 HoCha113 (LICENSE-CalamityOverhaul.txt).
+// Source: Content/PRTTypes/PRT_SparkAlpha.cs at commit 6e4c39c766.
+
+using InnoVault.PRT;
+using Microsoft.Xna.Framework.Graphics;
+using System;
+using Terraria;
+
+namespace BossAIChoiceOldFights.Prime.Particles;
+
+/// <summary>The same spark without glow, so dark colors can be seen.</summary>
+internal class PRT_SparkAlpha : BasePRT
+{
+    public Color InitialColor;
+    public bool AffectedByGravity;
+    public Entity entity = null!;
+    public override bool CanPool => true;
+    public override string Texture => OverhaulAssets.SparkPath;
+    public PRT_SparkAlpha Configure(bool affectedByGravity, int lifetime) {
+        InitialColor = Color;
+        AffectedByGravity = affectedByGravity;
+        Lifetime = lifetime;
+        return this;
+    }
+    public override void Reset() {
+        base.Reset();
+        InitialColor = default;
+        AffectedByGravity = false;
+        entity = null;
+    }
+    public override void AI() {
+        Scale *= 0.95f;
+        Color = Color.Lerp(InitialColor, Color.Transparent, (float)Math.Pow(LifetimeCompletion, 3D));
+        Velocity *= 0.95f;
+        if (Velocity.Length() < 12f && AffectedByGravity) {
+            Velocity.X *= 0.94f;
+            Velocity.Y += 0.25f;
+        }
+        Rotation = Velocity.ToRotation() + MathHelper.PiOver2;
+        if (entity != null) {
+            if (entity.active) {
+                Position += entity.velocity;
+            }
+        }
+    }
+
+    public override bool PreDraw(SpriteBatch spriteBatch) {
+        Vector2 scale = new Vector2(0.5f, 1.6f) * Scale;
+        Texture2D texture = PRTLoader.PRT_IDToTexture[ID];
+
+        spriteBatch.Draw(texture, Position - Main.screenPosition, null
+            , Color, Rotation, texture.Size() * 0.5f, scale, 0, 0f);
+        spriteBatch.Draw(texture, Position - Main.screenPosition, null
+            , Color, Rotation, texture.Size() * 0.5f, scale * new Vector2(0.45f, 1f), 0, 0f);
+
+        return false;
+    }
+}

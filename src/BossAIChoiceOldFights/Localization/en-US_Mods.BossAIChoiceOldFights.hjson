@@ -1,0 +1,88 @@
+AddedAI: {
+	OverhaulCultist: {
+		DisplayName: "Overhaul (old: clones and sacrifice)"
+		Tooltip:
+			'''
+			The Lunatic Cultist as he was in Calamity Overhaul until August 2026. He hides among his clones.
+			Hit the real one and he staggers without any defence.
+			Hit a clone and it strikes back, and after a second mistake he may catch you.
+			If you hurt him enough during his ritual, the Phantasm Dragon does not come. It needs no mode.
+			With Brutal World he has the life of today's version, otherwise that of your world.
+			He never heals, so the whole fight takes about as much life as is shown.
+			'''
+		MissingInOverhaul: Calamity Overhaul does not have {0} any more
+		UnknownToInnoVault: InnoVault has not loaded {0}
+	}
+
+	OverhaulEmpress: {
+		DisplayName: "Overhaul (old: cage and light bind)"
+		Tooltip:
+			'''
+			The Empress of Light as she was in Calamity Overhaul in August 2026.
+			Her author switched her off before she was finished, so we closed the gaps, and some things may still be rough.
+			She closes cages of light around you, and in the second phase whoever is still in the middle at the end is caught.
+			She hits four times then, but never kills with it. It needs no mode.
+			With Brutal World she gets more life like the other bosses, otherwise she has the life of your world.
+			She never heals. By day every other hit kills, as in the game.
+			'''
+		MissingInOverhaul: Calamity Overhaul does not have {0} any more
+		UnknownToInnoVault: InnoVault has not loaded {0}
+	}
+
+	OverhaulPrime: {
+		DisplayName: "Overhaul (old: with the Twins)"
+		Tooltip:
+			'''
+			Skeletron Prime as he was in Calamity Overhaul until the summer of 2026:
+			he calls the Twins to help him, and two huge Destroyers appear in between.
+			It needs no mode, and his life is that of today's version.
+			After half of it he loses his arms and repairs himself completely,
+			so the whole fight takes about one and a half times the life that is shown.
+			If that is too long for you, turn his life down on the page "Boss Life".
+			'''
+		MissingInOverhaul: Calamity Overhaul does not have {0} any more
+		UnknownToInnoVault: InnoVault has not loaded {0}
+	}
+}
+
+OldPrime: {
+	CoinGun: Don't try to kill me with this stupid thing! Die, organism!
+	SpazmatismComes: "EUX_001 deployed successfully, behavior logged: Collaborate with PCZ_001 to neutralize the target."
+	RetinazerComes: "EUX_002 deployed successfully, behavior logged: Collaborate with PCZ_001 to neutralize the target."
+	SpazmatismDamaged: EUX_001 main structure damaged, attempting to retreat from the battlefield...
+	RetinazerDamaged: EUX_002 main structure damaged, attempting to retreat from the battlefield...
+	TargetDead: Target has been terminated.
+	Leaving: Initiating extraction...
+	MissionFailed: Mission failed, attempting to retreat from the battlefield...
+}
+
+Projectiles: {
+	CrossPrediction.DisplayName: Warning Line
+	CultistArcSpark.DisplayName: Spark
+	CultistCinderPatch.DisplayName: Burning Ground
+	CultistElementOrb.DisplayName: Element Orb
+	CultistFireBolt.DisplayName: Fireball
+	CultistFrostMistZone.DisplayName: Freezing Mist
+	CultistIceLance.DisplayName: Ice Lance
+	CultistLightningOrb.DisplayName: Lightning Orb
+	CultistRitualCircle.DisplayName: Ritual
+	CultistSacrificeBrand.DisplayName: Brand
+	CultistSacrificeSeal.DisplayName: Sacrificial Seal
+	CultistSigilProj.DisplayName: Sigil
+	DeadLaser.DisplayName: Death Laser
+	EmpressAuroraVeil.DisplayName: Aurora
+	EmpressBlade.DisplayName: Sword of Light
+	EmpressLance.DisplayName: Lance of Light
+	EmpressLightBind.DisplayName: Light Bind
+	EmpressPetal.DisplayName: Petal of Light
+	EmpressPrismBolt.DisplayName: Prismatic Bolt
+	EmpressRadiance.DisplayName: Radiance
+	EmpressSnareSigil.DisplayName: Snare
+	EmpressSunray.DisplayName: Sun Ray
+	Fireball.DisplayName: Fireball
+	Mechanicalworm.DisplayName: The Destroyer
+	PrimeCannonOnSpan.DisplayName: Rocket
+	Probe.DisplayName: Probe
+	RocketSkeleton.DisplayName: Rocket
+	SetPosingStarm.DisplayName: Probe
+}
