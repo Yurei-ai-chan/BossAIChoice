@@ -4,7 +4,7 @@
 
 **English** · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Steam Workshop: Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Steam Workshop: Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Report a problem](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [Change log](src/BossAIChoice/CHANGELOG.md) · [Change log of Old Fights](src/BossAIChoiceOldFights/CHANGELOG.md) · [License](LICENSE)
+[Steam Workshop: Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam Workshop: Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Report a problem](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [Change log](src/BossAIChoice/CHANGELOG.md) · [Change log of Old Fights](src/BossAIChoiceOldFights/CHANGELOG.md) · [License](LICENSE)
 
 This repository holds both mods: "Who is it? - Boss AI Choice (Beta)" 0.5.0 and its add-on "Who is it? - Old Fights (Beta)" 0.1.0. Below they are called Boss AI Choice and Old Fights.
 
@@ -20,7 +20,7 @@ General rules of your mods stay with every choice, even with Vanilla: what Calam
 
 ## How to use it
 
-1. Get [Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases) from the Steam Workshop and enable it in the Mods menu.
+1. Get [Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) from the Steam Workshop and enable it in the Mods menu.
 2. Open its settings, page **Whose AI Each Boss Uses**. **All Bosses** at the top counts for every boss that has no choice of its own.
 3. Turn on the modes that your choices need. See the table below.
 4. Call the boss. A choice counts from the next spawn, never in the middle of a fight.

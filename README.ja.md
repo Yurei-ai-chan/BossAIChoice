@@ -4,7 +4,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · **日本語** · [한국어](README.ko.md)
 
-[Steamワークショップ：Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Steamワークショップ：Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [不具合の報告](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [変更履歴](src/BossAIChoice/CHANGELOG.md) · [Old Fightsの変更履歴](src/BossAIChoiceOldFights/CHANGELOG.md) · [ライセンス](LICENSE)
+[Steamワークショップ：Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steamワークショップ：Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [不具合の報告](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [変更履歴](src/BossAIChoice/CHANGELOG.md) · [Old Fightsの変更履歴](src/BossAIChoiceOldFights/CHANGELOG.md) · [ライセンス](LICENSE)
 
 このリポジトリには2つのMODがあります。「Who is it? - Boss AI Choice (Beta)」0.5.0と、そのアドオン「Who is it? - Old Fights (Beta)」0.1.0です。以下、Boss AI Choice、Old Fightsと呼びます。
 
@@ -20,7 +20,7 @@
 
 ## 使い方
 
-1. Steamワークショップで [Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases) を入手し、MODのメニューで有効にします。
+1. Steamワークショップで [Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) を入手し、MODのメニューで有効にします。
 2. 設定の **Whose AI Each Boss Uses** のページを開きます。一番上の **All Bosses** は、個別に選んでいないすべてのボスに使われます。
 3. 選んだAIに必要なモードをオンにします。下の表をご覧ください。
 4. ボスを呼びます。選択は次の出現から有効です。戦闘の途中では変わりません。

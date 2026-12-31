@@ -4,7 +4,7 @@
 
 [English](README.md) · **繁體中文** · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Steam 工作坊：Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Steam 工作坊：Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [回報問題](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [更新紀錄](src/BossAIChoice/CHANGELOG.md) · [Old Fights 更新紀錄](src/BossAIChoiceOldFights/CHANGELOG.md) · [授權](LICENSE)
+[Steam 工作坊：Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam 工作坊：Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [回報問題](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [更新紀錄](src/BossAIChoice/CHANGELOG.md) · [Old Fights 更新紀錄](src/BossAIChoiceOldFights/CHANGELOG.md) · [授權](LICENSE)
 
 這個 repo 裡有兩個模組：「Who is it? - Boss AI Choice (Beta)」0.5.0，和它的附屬模組「Who is it? - Old Fights (Beta)」0.1.0。以下簡稱 Boss AI Choice 和 Old Fights。
 
@@ -20,7 +20,7 @@
 
 ## 怎麼用
 
-1. 在 Steam 工作坊訂閱 [Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases)，然後在模組選單裡啟用。
+1. 在 Steam 工作坊訂閱 [Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605)，然後在模組選單裡啟用。
 2. 打開它的設定，進入 **Whose AI Each Boss Uses**（每個頭目用誰的 AI）那一頁。最上面的 **All Bosses**（所有頭目）用在沒有另外選的每個頭目。
 3. 開啟你的選擇需要的模式，請看下面的表。
 4. 召喚頭目。選擇從下一次出場開始算，不會在打到一半時改變。

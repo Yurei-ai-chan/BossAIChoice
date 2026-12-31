@@ -4,7 +4,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · **한국어**
 
-[Steam 창작마당: Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Steam 창작마당: Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [문제 신고](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [변경 기록](src/BossAIChoice/CHANGELOG.md) · [Old Fights 변경 기록](src/BossAIChoiceOldFights/CHANGELOG.md) · [라이선스](LICENSE)
+[Steam 창작마당: Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam 창작마당: Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [문제 신고](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [변경 기록](src/BossAIChoice/CHANGELOG.md) · [Old Fights 변경 기록](src/BossAIChoiceOldFights/CHANGELOG.md) · [라이선스](LICENSE)
 
 이 저장소에는 모드 두 개가 있습니다. "Who is it? - Boss AI Choice (Beta)" 0.5.0과 그 애드온 "Who is it? - Old Fights (Beta)" 0.1.0입니다. 아래에서는 Boss AI Choice와 Old Fights라고 부릅니다.
 
@@ -20,7 +20,7 @@
 
 ## 사용 방법
 
-1. Steam 창작마당에서 [Boss AI Choice](https://github.com/Yurei-ai-chan/BossAIChoice/releases)를 받아 모드 메뉴에서 켭니다.
+1. Steam 창작마당에서 [Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605)를 받아 모드 메뉴에서 켭니다.
 2. 설정에서 **Whose AI Each Boss Uses** 페이지를 엽니다. 맨 위의 **All Bosses**는 따로 고르지 않은 모든 보스에 적용됩니다.
 3. 고른 AI에 필요한 모드(mode)를 월드에서 켭니다. 아래 표를 보세요.
 4. 보스를 부릅니다. 선택은 다음 출현부터 적용되며, 전투 중에는 바뀌지 않습니다.
