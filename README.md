@@ -4,7 +4,7 @@
 
 **English** · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Steam Workshop: Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam Workshop: Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [Report a problem](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [Change log](src/BossAIChoice/CHANGELOG.md) · [Change log of Old Fights](src/BossAIChoiceOldFights/CHANGELOG.md) · [License](LICENSE)
+[Steam Workshop: Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam Workshop: Old Fights](https://steamcommunity.com/sharedfiles/filedetails/?id=3867021613) · [Report a problem](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [Change log](src/BossAIChoice/CHANGELOG.md) · [Change log of Old Fights](src/BossAIChoiceOldFights/CHANGELOG.md) · [License](LICENSE)
 
 This repository holds both mods: "Who is it? - Boss AI Choice (Beta)" 0.5.0 and its add-on "Who is it? - Old Fights (Beta)" 0.1.0. Below they are called Boss AI Choice and Old Fights.
 
@@ -73,7 +73,7 @@ The second settings page multiplies the life of bosses, from x 0.1 to x 50.
 
 ## Add-on: Old Fights
 
-[Who is it? - Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) adds three further options to the settings of Boss AI Choice. It needs **Boss AI Choice, Calamity Overhaul and InnoVault**. The options need no mode. In multiplayer all players need it.
+[Who is it? - Old Fights](https://steamcommunity.com/sharedfiles/filedetails/?id=3867021613) adds three further options to the settings of Boss AI Choice. It needs **Boss AI Choice, Calamity Overhaul and InnoVault**. The options need no mode. In multiplayer all players need it.
 
 | Boss | Option in the settings | The fight |
 |---|---|---|

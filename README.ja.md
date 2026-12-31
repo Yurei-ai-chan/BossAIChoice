@@ -4,7 +4,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · **日本語** · [한국어](README.ko.md)
 
-[Steamワークショップ：Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steamワークショップ：Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [不具合の報告](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [変更履歴](src/BossAIChoice/CHANGELOG.md) · [Old Fightsの変更履歴](src/BossAIChoiceOldFights/CHANGELOG.md) · [ライセンス](LICENSE)
+[Steamワークショップ：Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steamワークショップ：Old Fights](https://steamcommunity.com/sharedfiles/filedetails/?id=3867021613) · [不具合の報告](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [変更履歴](src/BossAIChoice/CHANGELOG.md) · [Old Fightsの変更履歴](src/BossAIChoiceOldFights/CHANGELOG.md) · [ライセンス](LICENSE)
 
 このリポジトリには2つのMODがあります。「Who is it? - Boss AI Choice (Beta)」0.5.0と、そのアドオン「Who is it? - Old Fights (Beta)」0.1.0です。以下、Boss AI Choice、Old Fightsと呼びます。
 
@@ -73,7 +73,7 @@
 
 ## アドオン：Old Fights
 
-[Who is it? - Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) は、Boss AI Choiceの設定に選択肢を3つ追加します。**Boss AI Choice、Calamity Overhaul、InnoVault** が必要です。モードは不要です。マルチプレイでは全プレイヤーに必要です。
+[Who is it? - Old Fights](https://steamcommunity.com/sharedfiles/filedetails/?id=3867021613) は、Boss AI Choiceの設定に選択肢を3つ追加します。**Boss AI Choice、Calamity Overhaul、InnoVault** が必要です。モードは不要です。マルチプレイでは全プレイヤーに必要です。
 
 | ボス | 設定での名前 | 戦闘の内容 |
 |---|---|---|

@@ -4,7 +4,7 @@
 
 [English](README.md) · **繁體中文** · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Steam 工作坊：Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam 工作坊：Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) · [回報問題](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [更新紀錄](src/BossAIChoice/CHANGELOG.md) · [Old Fights 更新紀錄](src/BossAIChoiceOldFights/CHANGELOG.md) · [授權](LICENSE)
+[Steam 工作坊：Boss AI Choice](https://steamcommunity.com/sharedfiles/filedetails/?id=3867016605) · [Steam 工作坊：Old Fights](https://steamcommunity.com/sharedfiles/filedetails/?id=3867021613) · [回報問題](https://github.com/Yurei-ai-chan/BossAIChoice/issues) · [更新紀錄](src/BossAIChoice/CHANGELOG.md) · [Old Fights 更新紀錄](src/BossAIChoiceOldFights/CHANGELOG.md) · [授權](LICENSE)
 
 這個 repo 裡有兩個模組：「Who is it? - Boss AI Choice (Beta)」0.5.0，和它的附屬模組「Who is it? - Old Fights (Beta)」0.1.0。以下簡稱 Boss AI Choice 和 Old Fights。
 
@@ -73,7 +73,7 @@
 
 ## 附屬模組：Old Fights
 
-[Who is it? - Old Fights](https://github.com/Yurei-ai-chan/BossAIChoice/releases) 在 Boss AI Choice 的設定裡多加三個選項。它需要 **Boss AI Choice、災厄大修（Calamity Overhaul）和 InnoVault**。這些選項不用開任何模式。多人模式裡，每個玩家都要裝。
+[Who is it? - Old Fights](https://steamcommunity.com/sharedfiles/filedetails/?id=3867021613) 在 Boss AI Choice 的設定裡多加三個選項。它需要 **Boss AI Choice、災厄大修（Calamity Overhaul）和 InnoVault**。這些選項不用開任何模式。多人模式裡，每個玩家都要裝。
 
 | 頭目 | 設定裡的選項 | 戰鬥內容 |
 |---|---|---|
